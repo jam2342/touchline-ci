@@ -1,0 +1,3 @@
+sim-cli v2 matrix --fit 250000 --rounds 200
+sim-cli v2 matrix --fit 250000 --rounds 200 --seed 2
+sim-cli v2 matrix --rounds 600 --plan 4-3-3 --plan 4-3-3,compact=compact --plan 4-3-3,compact=stretched --plan 4-3-3,open-marking=man --plan 4-3-3,open-marking=zonal
