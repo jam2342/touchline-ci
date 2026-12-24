@@ -1,0 +1,18 @@
+sim-cli calibrate --seasons 20 --pack bundesliga
+sim-cli calibrate --seasons 20 --pack super-lig
+sim-cli calibrate --seasons 20 --pack serie-a
+sim-cli calibrate --seasons 20 --pack la-liga
+sim-cli calibrate --seasons 20 --pack ligue-1
+sim-cli calibrate --seasons 20 --pack premier-league
+sim-cli calibrate --seasons 20 --pack germany --division 2
+sim-cli calibrate --seasons 20 --pack germany --division 3
+sim-cli calibrate --seasons 20 --pack turkey --division 2
+sim-cli calibrate --seasons 20 --pack turkey --division 3
+sim-cli calibrate --seasons 20 --pack spain --division 2
+sim-cli calibrate --seasons 20 --pack spain --division 3
+sim-cli calibrate --seasons 20 --pack italy --division 2
+sim-cli calibrate --seasons 20 --pack italy --division 3
+sim-cli calibrate --seasons 20 --pack france --division 2
+sim-cli calibrate --seasons 20 --pack france --division 3
+sim-cli calibrate --seasons 20 --pack england --division 2
+sim-cli calibrate --seasons 20 --pack england --divisions 3 --division 3

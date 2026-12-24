@@ -1,0 +1,159 @@
+//! `sim-cli finance rules|filings|orders`: the leagues' squad-cost tests in a career
+//! (finance plan step F8). Everything printed here is simulated.
+
+use std::error::Error;
+
+use sim_core::finance::regulator::{Decision, Filing};
+use sim_store::Career;
+
+use crate::finance::{club_of, pounds};
+use sim_store::pages::{finding, found, stage};
+
+const NOTE: &str = "Simulated figures: not any real club's accounts, and no finding about one.";
+
+fn code(career: &Career, club: u32) -> String {
+    let clubs = career.world.matchday().map(|s| &s.clubs);
+    clubs.and_then(|c| c.get(&sim_core::TeamId(u64::from(club)))).map_or("?".into(), |c| c.code.clone())
+}
+
+fn share(bps: i128) -> String {
+    format!("{}.{}%", bps / 100, bps % 100 / 10)
+}
+
+/// Where the clubs stand today: a table, or one club's working.
+pub fn print_standings(career: &Career, club: Option<&str>) -> Result<(), Box<dyn Error>> {
+    println!("{NOTE}");
+    if let Some(club) = club {
+        let club = club_of(career, Some(club))?;
+        let Some(view) = career.world.cost_view(club)? else {
+            println!("{} plays in no division these rules cover.", code(career, club));
+            return Ok(());
+        };
+        let w = &view.working;
+        println!("{}, {} squad cost, {}/{:02}, as things stand on {} (an estimate, which decides nothing)",
+            code(career, club), view.authority.label(), w.season, (w.season + 1) % 100, w.assessed);
+        println!("Rule: {}", w.source);
+        for line in &w.lines {
+            println!("  {:<42} {:>16}  {}{}", line.name, line.amount.to_string(), line.clause, if line.counted { "" } else { " (not counted)" });
+        }
+        for t in &w.thresholds {
+            println!("  {} at {}: {}", t.name, share(i128::from(t.bps)), t.limit);
+        }
+        if let Some(ratio) = &w.ratio {
+            println!("  ratio {}", share(ratio.basis_points()));
+        }
+        println!("Finding: {} ({})", finding(w.outcome.finding()), w.reason);
+        for gap in view.gaps.iter().map(String::as_str).chain(w.unverified()).chain(w.not_covered.iter().copied()) {
+            println!("  - {gap}");
+        }
+        return Ok(());
+    }
+    println!("{:<5} {:<15} {:>10} {:>10} {:>8}  estimate today", "club", "league", "cost", "revenue", "ratio");
+    let books = career.world.books().ok_or("this career has no books")?;
+    let mut clubs: Vec<u32> = books.ledger().clubs().map(|(c, _)| c).collect();
+    clubs.sort_unstable();
+    let mut rows = Vec::new();
+    for club in clubs {
+        let Some(view) = career.world.cost_view(club)? else { continue };
+        rows.push((view.authority, club, view));
+    }
+    rows.sort_by_key(|(authority, club, _)| (*authority, *club));
+    for (authority, club, view) in rows {
+        let w = &view.working;
+        let amount = |names: [&str; 4]| names.iter().find_map(|n| w.line(n)).map_or("-".into(), |p| pounds(p.pence()));
+        println!("{:<5} {:<15} {:>10} {:>10} {:>8}  {}", code(career, club), authority.label(),
+            amount(["squad cost", "included cost", "labour cost", "spending"]),
+            amount(["football revenue", "turnover", "revenue", "income base"]),
+            w.ratio.map_or("-".into(), |r| share(r.basis_points())), finding(w.outcome.finding()));
+    }
+    Ok(())
+}
+
+/// The tests filed so far.
+pub fn print_filings(career: &Career, club: Option<&str>) -> Result<(), Box<dyn Error>> {
+    let books = career.world.books().ok_or("this career has no books")?;
+    let Some((_, _, enforced)) = career.world.regulation_rule() else {
+        return Err("no cost tests are filed in this career (create it with --finance --cost-rules observe|enforce)".into());
+    };
+    println!("{NOTE}");
+    println!("{}", if enforced { "Filed tests can lead to orders (`finance orders`)." } else { "This career only observes: no filing decides anything." });
+    let club = club.map(|c| club_of(career, Some(c))).transpose()?;
+    for f in books.filings().iter().filter(|f| club.is_none_or(|club| club == f.club)) {
+        println!("{} {:<5} {}/{:02} {:<10} {:>8}  {}{}", f.assessed, code(career, f.club), f.season, (f.season + 1) % 100,
+            f.check.label(), f.ratio.map_or("-".into(), |r| share(i128::from(r))), found(&f.found), levy(f));
+        if club.is_some() {
+            for e in &f.entries {
+                println!("      {:<42} {:>16}  {}{}", e.name, e.amount.to_string(), e.clause, if e.counted { "" } else { " (not counted)" });
+            }
+            for gap in &f.gaps {
+                println!("      - {gap}");
+            }
+        }
+    }
+    Ok(())
+}
+
+fn levy(filing: &Filing) -> String {
+    let levy = filing.amount("levy").filter(|l| l.is_positive());
+    levy.map_or(String::new(), |l| format!("; levy {l}"))
+}
+
+/// Every order and where it stands today.
+pub fn print_orders(career: &Career) -> Result<(), Box<dyn Error>> {
+    let books = career.world.books().ok_or("this career has no books")?;
+    println!("{NOTE}");
+    if books.cases().is_empty() {
+        println!("No squad-cost orders.");
+    }
+    for case in books.cases() {
+        let o = &case.order;
+        println!("{} {:<5} {} order {} ({}): {}", o.notified, code(career, o.club), o.authority.label(), o.key, o.remedy,
+            stage(case, career.world.today()));
+        if let Some(day) = case.challenged {
+            println!("      challenged {day}");
+        }
+        for (day, decision) in &case.decisions {
+            println!("      {day}: {}", match decision {
+                Decision::Upheld => "upheld".into(),
+                Decision::Varied { remedy } => format!("varied to {remedy}"),
+                Decision::Overturned => "overturned".to_string(),
+            });
+        }
+    }
+    Ok(())
+}
+
+/// Clubs living on their facility or behind with their bills, and how many payrolls were
+/// late.
+pub fn print_distress(career: &Career) -> Result<(), Box<dyn Error>> {
+    let books = career.world.books().ok_or("this career has no books")?;
+    if career.world.spending_rule().is_none_or(|(_, model)| model < 2) {
+        return Err("clubs pay from below zero in this career (create it with --finance --budgets enforce)".into());
+    }
+    let today = career.world.today();
+    println!("{:<5} {:>9} {:>9} {:>9} {:>9} {:>9} {:>9} {:>13} {:>10}", "club", "cash", "drawn", "limit", "unpaid", "wages", "oldest", "late payrolls", "in a row");
+    let (mut clubs, mut behind, mut twice) = (0, 0, 0);
+    for (club, _) in books.ledger().clubs() {
+        clubs += 1;
+        let (drawn, limit) = career.world.facility(club);
+        let arrears = books.arrears(club, today);
+        let late = books.late_payrolls(club, today);
+        // Payrolls fall due monthly, so late ones less than 32 days apart are in a row.
+        let (mut run, mut longest) = (0, 0);
+        for (k, (due, _)) in late.iter().enumerate() {
+            run = if k > 0 && (*due - late[k - 1].0).num_days() < 32 { run + 1 } else { 1 };
+            longest = longest.max(run);
+        }
+        behind += usize::from(arrears.owed > 0);
+        twice += usize::from(longest >= 2);
+        if !drawn.is_positive() && arrears.owed == 0 && late.is_empty() {
+            continue;
+        }
+        let oldest = if arrears.owed > 0 { format!("{} days", arrears.oldest) } else { "-".into() };
+        println!("{:<5} {:>9} {:>9} {:>9} {:>9} {:>9} {:>9} {:>13} {:>10}", code(career, club),
+            pounds(books.ledger().balance(club, 1000) as i64), pounds(drawn.pence()), pounds(limit.pence()),
+            pounds(arrears.owed as i64), pounds(arrears.wages as i64), oldest, late.len(), longest);
+    }
+    println!("{behind} of {clubs} clubs are behind with a bill today; {twice} have missed two payrolls in a row at some point.");
+    Ok(())
+}
