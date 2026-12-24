@@ -1,0 +1,24 @@
+N=12 START=-5.3 FINDS=1.5 sim_core diag_youth_against --ignored --nocapture
+N=12 START=-5.3 FINDS=0.5 sim_core diag_youth_against --ignored --nocapture
+N=12 START=-5.45 FINDS=1.5 sim_core diag_youth_against --ignored --nocapture
+N=12 START=-5.45 FINDS=0.5 sim_core diag_youth_against --ignored --nocapture
+YOUTH=0 SEED=1 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+START=-5.3 FINDS=1.5 YOUTH=1 SEED=1 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+START=-5.3 FINDS=0.5 YOUTH=1 SEED=1 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+START=-5.45 FINDS=0.5 YOUTH=1 SEED=1 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+YOUTH=0 SEED=2 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+START=-5.3 FINDS=1.5 YOUTH=1 SEED=2 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+START=-5.3 FINDS=0.5 YOUTH=1 SEED=2 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+START=-5.45 FINDS=0.5 YOUTH=1 SEED=2 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+YOUTH=0 SEED=3 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+START=-5.3 FINDS=1.5 YOUTH=1 SEED=3 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+START=-5.3 FINDS=0.5 YOUTH=1 SEED=3 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+START=-5.45 FINDS=0.5 YOUTH=1 SEED=3 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+YOUTH=0 SEED=4 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+START=-5.3 FINDS=1.5 YOUTH=1 SEED=4 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+START=-5.3 FINDS=0.5 YOUTH=1 SEED=4 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+START=-5.45 FINDS=0.5 YOUTH=1 SEED=4 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+YOUTH=0 SEED=5 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+START=-5.3 FINDS=1.5 YOUTH=1 SEED=5 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+START=-5.3 FINDS=0.5 YOUTH=1 SEED=5 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
+START=-5.45 FINDS=0.5 YOUTH=1 SEED=5 SEASONS=8 BUDGETS=1 MARKET=1 STAFF=1 sim_core diag_long_career --ignored --nocapture
