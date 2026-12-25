@@ -1,0 +1,7 @@
+SEASONS=8 SEED=1 sim_core diag_world_health --ignored --nocapture
+SEASONS=8 SEED=2 sim_core diag_world_health --ignored --nocapture
+SEASONS=8 PACK=germany sim_core diag_world_health --ignored --nocapture
+SEASONS=8 PACK=france sim_core diag_world_health --ignored --nocapture
+SEASONS=8 PACK=spain sim_core diag_world_health --ignored --nocapture
+SEASONS=8 PACK=italy sim_core diag_world_health --ignored --nocapture
+SEASONS=8 PACK=turkey sim_core diag_world_health --ignored --nocapture
