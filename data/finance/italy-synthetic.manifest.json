@@ -1,0 +1,23 @@
+{
+  "pack": "italy-synthetic.json",
+  "sha256": "123ed3d436e929ad9baebad34a1b7659cb1ceb1912bbe97706d08bb3887ce254",
+  "inputs": [
+    {
+      "path": "data/leagues/serie-a.json",
+      "sha256": "013ba6569cdaed413becefe69d033d9314a9f23855a10ad25714b452bda147b8"
+    },
+    {
+      "path": "data/leagues/serie-b.json",
+      "sha256": "d5e99e0c2c4da1925e8302e7e19c88f8fafb77dac5e6b89ec9a672f3c7d5c3a9"
+    },
+    {
+      "path": "data/leagues/serie-c.json",
+      "sha256": "4e608e5c03731f48c5c69fae8d68399612439f1d5294ee7276fd32e1a1d64cb0"
+    },
+    {
+      "path": "data/leagues/serie-d.json",
+      "sha256": "ec441988e9c8128b890c9921301a4d728c81edc4a29a4706b9fba1414846c958"
+    }
+  ],
+  "builder": "data/build_finance_abroad.py"
+}

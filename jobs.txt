@@ -1,0 +1,26 @@
+HOLD=1 STOPS=420 N=4 SEED=1 SABOTAGE=0 BOARD=3 sim_core diag_human_employment --ignored --nocapture
+HOLD=1 STOPS=420 N=4 SEED=5 SABOTAGE=0 BOARD=3 sim_core diag_human_employment --ignored --nocapture
+HOLD=1 STOPS=420 N=4 SEED=9 SABOTAGE=0 BOARD=3 sim_core diag_human_employment --ignored --nocapture
+HOLD=1 STOPS=420 N=4 SEED=13 SABOTAGE=0 BOARD=3 sim_core diag_human_employment --ignored --nocapture
+HOLD=1 STOPS=420 N=4 SEED=1 SABOTAGE=1 BOARD=3 sim_core diag_human_employment --ignored --nocapture
+HOLD=1 STOPS=420 N=4 SEED=5 SABOTAGE=1 BOARD=3 sim_core diag_human_employment --ignored --nocapture
+HOLD=1 STOPS=420 N=4 SEED=9 SABOTAGE=1 BOARD=3 sim_core diag_human_employment --ignored --nocapture
+HOLD=1 STOPS=420 N=4 SEED=13 SABOTAGE=1 BOARD=3 sim_core diag_human_employment --ignored --nocapture
+HOLD=1 STOPS=420 N=4 SEED=1 SABOTAGE=0 BOARD=4 sim_core diag_human_employment --ignored --nocapture
+HOLD=1 STOPS=420 N=4 SEED=5 SABOTAGE=0 BOARD=4 sim_core diag_human_employment --ignored --nocapture
+HOLD=1 STOPS=420 N=4 SEED=9 SABOTAGE=0 BOARD=4 sim_core diag_human_employment --ignored --nocapture
+HOLD=1 STOPS=420 N=4 SEED=13 SABOTAGE=0 BOARD=4 sim_core diag_human_employment --ignored --nocapture
+HOLD=1 STOPS=420 N=4 SEED=1 SABOTAGE=1 BOARD=4 sim_core diag_human_employment --ignored --nocapture
+HOLD=1 STOPS=420 N=4 SEED=5 SABOTAGE=1 BOARD=4 sim_core diag_human_employment --ignored --nocapture
+HOLD=1 STOPS=420 N=4 SEED=9 SABOTAGE=1 BOARD=4 sim_core diag_human_employment --ignored --nocapture
+HOLD=1 STOPS=420 N=4 SEED=13 SABOTAGE=1 BOARD=4 sim_core diag_human_employment --ignored --nocapture
+ALL=1 BOARD=3 N=1 SEED=1 SEASONS=30 sim_core diag_sackings_career --ignored --nocapture
+ALL=1 BOARD=3 N=1 SEED=2 SEASONS=30 sim_core diag_sackings_career --ignored --nocapture
+ALL=1 BOARD=4 N=1 SEED=1 SEASONS=30 sim_core diag_sackings_career --ignored --nocapture
+ALL=1 BOARD=4 N=1 SEED=2 SEASONS=30 sim_core diag_sackings_career --ignored --nocapture
+BOARD=3 N=8 SEASONS=5 sim_core diag_sackings_career --ignored --nocapture
+BOARD=4 N=8 SEASONS=5 sim_core diag_sackings_career --ignored --nocapture
+SEED=1 N=4 SEASONS=30 sim_core diag_manager_careers --ignored --nocapture
+PACK=england SEED=1 N=4 SEASONS=8 sim_core diag_manager_careers --ignored --nocapture
+SEED=5 N=4 SEASONS=30 sim_core diag_manager_careers --ignored --nocapture
+PACK=england SEED=5 N=4 SEASONS=8 sim_core diag_manager_careers --ignored --nocapture
