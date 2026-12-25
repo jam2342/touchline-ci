@@ -1,0 +1,8 @@
+sim_core regulate:: --nocapture
+sim_core rules:: --nocapture
+sim_core plans_of_2028_skip_exactly --ignored --nocapture
+sim_core clubs_driven_under_are_sold_and_skip_exactly --ignored --nocapture
+sim_core three_regulated_seasons_skip_exactly_and_keep_every_side --ignored --nocapture
+RULES=1 BUDGETS=1 MARKET=1 SCOUTING=1 STAFF=1 YOUTH=1 SEASONS=6 SEED=1 sim_core diag_long_career --ignored --nocapture
+RULES=1 BUDGETS=1 MARKET=1 SCOUTING=1 STAFF=1 YOUTH=1 SEASONS=6 SEED=2 sim_core diag_long_career --ignored --nocapture
+RULES=1 BUDGETS=1 MARKET=1 SCOUTING=1 STAFF=1 YOUTH=1 SEASONS=6 SEED=3 sim_core diag_long_career --ignored --nocapture
