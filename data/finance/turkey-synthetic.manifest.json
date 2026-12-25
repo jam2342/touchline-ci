@@ -1,0 +1,23 @@
+{
+  "pack": "turkey-synthetic.json",
+  "sha256": "1b13348359894b2f9959aced17db4117da4b24971481d1a5b8721752dca58abd",
+  "inputs": [
+    {
+      "path": "data/leagues/super-lig.json",
+      "sha256": "23b9a465df517810fa8859021ffe017dbedd9917d960dbde7f4797585227ce9d"
+    },
+    {
+      "path": "data/leagues/1-lig.json",
+      "sha256": "f178ba004b179748064c90a043c81f24b80b3b0a7656be38406cf0dd0430980d"
+    },
+    {
+      "path": "data/leagues/2-lig.json",
+      "sha256": "ad540d9c6a167b0cd28d3e5f42eaefa12067b7c3cf64edbde21f44b61841af6f"
+    },
+    {
+      "path": "data/leagues/3-lig.json",
+      "sha256": "1a59ec7ce38f3d9eec9c98fb94c74a2d0bfc38b4ba9db0cbf25e0cd97018ae92"
+    }
+  ],
+  "builder": "data/build_finance_abroad.py"
+}

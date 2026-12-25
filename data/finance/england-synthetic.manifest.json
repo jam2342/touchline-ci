@@ -1,0 +1,27 @@
+{
+  "pack": "england-synthetic.json",
+  "sha256": "c8bf7b5c6b744f7775501df24903d1e88761e343d2074bd85fef21e3ab7f558b",
+  "inputs": [
+    {
+      "path": "data/premier_league_2026_27.json",
+      "sha256": "6f4843cfb993370c97e37bd31823e3c057f42aed5b48e9de6c38fbfdd6936a8a"
+    },
+    {
+      "path": "data/club_strength_2026_27.json",
+      "sha256": "a09b5f969cc5c6c45e9918652eaa01d4bb238fededa3090b8ad92c77362a4102"
+    },
+    {
+      "path": "data/leagues/championship.json",
+      "sha256": "0adb8de946d92367f1fe44ab3c668cc14ac98fe63b404ac5b44dc18ea7302c67"
+    },
+    {
+      "path": "data/leagues/league-one.json",
+      "sha256": "845ae11681f109feb8f4fed351e6514872e9af6bd9668a47c72da37eae0a62ea"
+    },
+    {
+      "path": "data/leagues/league-two.json",
+      "sha256": "d00cd49efc8c82501335d834ab01c51dc938f4cb1607dfa16382f1e607e2bc54"
+    }
+  ],
+  "builder": "data/build_finance_pack.py"
+}
