@@ -1,0 +1,8 @@
+sim-cli calibrate --seasons 20 --ideas --pack bundesliga
+sim-cli calibrate --seasons 20 --ideas --pack super-lig
+sim-cli calibrate --seasons 20 --ideas --pack germany --division 2
+sim-cli calibrate --seasons 20 --ideas --pack germany --division 3
+sim-cli calibrate --seasons 20 --ideas --pack turkey --division 2
+sim-cli calibrate --seasons 20 --ideas --pack spain --division 2
+sim-cli calibrate --seasons 20 --ideas --pack spain --division 3
+sim-cli calibrate --seasons 20 --ideas --pack italy --division 3
