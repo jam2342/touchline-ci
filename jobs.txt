@@ -1,0 +1,8 @@
+SEED=1 SEASONS=8 BUDGETS=1 MARKET=1 SCOUTING=1 RULES=1 sim_core diag_long_career --ignored --nocapture
+SEED=2 SEASONS=8 BUDGETS=1 MARKET=1 SCOUTING=1 RULES=1 sim_core diag_long_career --ignored --nocapture
+SEED=3 SEASONS=8 BUDGETS=1 MARKET=1 SCOUTING=1 RULES=1 sim_core diag_long_career --ignored --nocapture
+SEED=4 SEASONS=8 BUDGETS=1 MARKET=1 SCOUTING=1 RULES=1 sim_core diag_long_career --ignored --nocapture
+SEED=5 SEASONS=8 BUDGETS=1 MARKET=1 SCOUTING=1 RULES=1 sim_core diag_long_career --ignored --nocapture
+SEED=6 SEASONS=8 BUDGETS=1 MARKET=1 SCOUTING=1 RULES=1 sim_core diag_long_career --ignored --nocapture
+SEED=7 SEASONS=8 BUDGETS=1 MARKET=1 SCOUTING=1 RULES=1 sim_core diag_long_career --ignored --nocapture
+SEED=8 SEASONS=8 BUDGETS=1 MARKET=1 SCOUTING=1 RULES=1 sim_core diag_long_career --ignored --nocapture
