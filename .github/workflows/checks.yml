@@ -1,0 +1,54 @@
+# The long checks, spread over many machines. scripts/cloud-check.sh copies this file and
+# the code it tests to the public checks repo; nothing here runs in the private one.
+name: checks
+on:
+  push:
+    branches-ignore: ['run-*']
+permissions:
+  contents: read
+env:
+  CARGO_TERM_COLOR: never
+  CARGO_INCREMENTAL: "0"
+jobs:
+  build:
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install "$(cat rust-version.txt)" --profile minimal && rustup default "$(cat rust-version.txt)"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            target
+          key: work-${{ hashFiles('Cargo.lock', 'rust-version.txt') }}
+      - run: cargo build --profile work --locked -p sim-cli
+      - name: Build every test once
+        run: |
+          cargo test --profile work --locked --workspace --no-run --message-format=json > built.json
+          mkdir -p out
+          cp target/work/sim-cli out/
+          # The library tests go to the other machines; the small programs' tests run here.
+          for name in sim_core sim_store; do
+            path=$(jq -r --arg n "$name" 'select(.reason == "compiler-artifact" and .profile.test
+              and .target.name == $n and (.target.kind | index("lib"))) | .executable' built.json)
+            cp "$path" "out/$name"
+          done
+      - run: cargo test --profile work --locked --workspace --bins --test '*'
+      - run: scripts/reference-check.sh out/sim-cli
+      - uses: actions/upload-artifact@v4
+        with: { name: tests, path: out, retention-days: 1 }
+      # The cache keeps the libraries; our own crates are built afresh.
+      - run: cargo clean --profile work -p sim-core -p sim-store -p sim-cli
+  test:
+    needs: build
+    runs-on: ubuntu-24.04-arm
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: tests, path: out }
+      - run: scripts/cloud/shard.sh ${{ matrix.shard }} 16
+        timeout-minutes: 40
