@@ -1,0 +1,10 @@
+SEASONS=14 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=1 TL_START=-3.2 sim_core diag_long_career --ignored --nocapture
+SEASONS=14 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=1 TL_START=-3.7 sim_core diag_long_career --ignored --nocapture
+SEASONS=14 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=1 TL_START=-4.2 sim_core diag_long_career --ignored --nocapture
+SEASONS=14 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=1 SCOUTING=1 sim_core diag_long_career --ignored --nocapture
+SEASONS=14 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=0 TL_Y=0.3 TL_YS=0.25 sim_core diag_long_career --ignored --nocapture
+TL_START=-3.2 sim_core diag_youth_against_the_old_intake --ignored --nocapture
+TL_START=-3.7 sim_core diag_youth_against_the_old_intake --ignored --nocapture
+TL_START=-4.2 sim_core diag_youth_against_the_old_intake --ignored --nocapture
+sim_core honest --ignored --nocapture
+sim_core scouting:: --nocapture
