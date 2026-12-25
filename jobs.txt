@@ -1,0 +1,15 @@
+SEED=1 SEASONS=10 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=1 sim_core diag_long_career --ignored --nocapture
+SEED=2 SEASONS=10 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=1 sim_core diag_long_career --ignored --nocapture
+SEED=3 SEASONS=10 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=1 sim_core diag_long_career --ignored --nocapture
+SEED=4 SEASONS=10 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=1 sim_core diag_long_career --ignored --nocapture
+SEED=1 SEASONS=10 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=0 sim_core diag_long_career --ignored --nocapture
+SEED=2 SEASONS=10 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=0 sim_core diag_long_career --ignored --nocapture
+PACK=germany SEASONS=10 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=1 sim_core diag_long_career --ignored --nocapture
+PACK=france SEASONS=10 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=1 sim_core diag_long_career --ignored --nocapture
+PACK=spain SEASONS=10 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=1 sim_core diag_long_career --ignored --nocapture
+PACK=italy SEASONS=10 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=1 sim_core diag_long_career --ignored --nocapture
+PACK=turkey SEASONS=10 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=1 sim_core diag_long_career --ignored --nocapture
+sim-cli calibrate --contracts --development --seasons 20
+sim-cli calibrate --pack england --rollovers 2 --contracts --development --seasons 10
+SEASONS=14 sim_core diag_veterans --ignored --nocapture
+sim_core diag_youth_against_the_old_intake --ignored --nocapture
