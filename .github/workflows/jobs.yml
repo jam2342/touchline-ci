@@ -1,0 +1,56 @@
+# Long runs that only print: calibrations, diagnostics, fits. scripts/cloud-check.sh --run
+# FILE pushes one job a line of FILE to a `run-` branch, and each has a machine to itself.
+name: jobs
+on:
+  push:
+    branches: ['run-*']
+permissions:
+  contents: read
+env:
+  CARGO_TERM_COLOR: never
+  CARGO_INCREMENTAL: "0"
+jobs:
+  build:
+    outputs:
+      lines: ${{ steps.lines.outputs.lines }}
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install "$(cat rust-version.txt)" --profile minimal && rustup default "$(cat rust-version.txt)"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            target
+          key: work-${{ hashFiles('Cargo.lock', 'rust-version.txt') }}
+      - run: cargo build --profile work --locked -p sim-cli
+      - run: |
+          cargo test --profile work --locked --workspace --lib --no-run --message-format=json > built.json
+          mkdir -p out
+          cp target/work/sim-cli out/
+          for name in sim_core sim_store; do
+            cp "$(jq -r --arg n "$name" 'select(.reason == "compiler-artifact" and .profile.test
+              and .target.name == $n) | .executable' built.json)" "out/$name"
+          done
+      - id: lines
+        run: echo "lines=$(jq -cRn '[inputs | select(length > 0)]' jobs.txt)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with: { name: tests, path: out, retention-days: 1 }
+      - run: cargo clean --profile work -p sim-core -p sim-store -p sim-cli
+  run:
+    needs: build
+    runs-on: ubuntu-24.04-arm
+    strategy:
+      fail-fast: false
+      matrix:
+        line: ${{ fromJSON(needs.build.outputs.lines) }}
+    name: ${{ matrix.line }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: tests, path: out }
+      - name: result
+        env:
+          LINE: ${{ matrix.line }}
+        run: chmod +x out/* && export PATH="$PWD/out:$PATH" && bash -c "$LINE"
+        timeout-minutes: 120

@@ -1,0 +1,23 @@
+{
+  "pack": "germany-synthetic.json",
+  "sha256": "36cf9228c48d9065926362c7ae42669ac151f057943f31ddf464bbe0c4217f44",
+  "inputs": [
+    {
+      "path": "data/leagues/bundesliga.json",
+      "sha256": "96e8116f1b997a3756047e8bc0ab6cca324dda27159370b2a77bc4ae0c775181"
+    },
+    {
+      "path": "data/leagues/2-bundesliga.json",
+      "sha256": "9919bebc4b65886b200da93ec3cd80a3018608929df5fcaeaad2a658ae26a90c"
+    },
+    {
+      "path": "data/leagues/3-liga.json",
+      "sha256": "edbc6435e8df335b55a0a7c8e55425161a51f7d03fa35047565c60b013ea3033"
+    },
+    {
+      "path": "data/leagues/regionalliga.json",
+      "sha256": "6435d5659d0f3d4a8213ab4a0d9062ef383a872c9f9e736c7437697b9abafa0e"
+    }
+  ],
+  "builder": "data/build_finance_abroad.py"
+}
