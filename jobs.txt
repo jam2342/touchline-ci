@@ -1,0 +1,13 @@
+PACK=spain SEED=2 SEASONS=10 BUDGETS=1 MARKET=1 TICKETS=0 sim_core diag_long_career --ignored --nocapture
+PACK=spain SEED=2 SEASONS=10 BUDGETS=1 MARKET=1 TICKETS=1 sim_core diag_long_career --ignored --nocapture
+PACK=spain SEED=3 SEASONS=10 BUDGETS=1 MARKET=1 TICKETS=0 sim_core diag_long_career --ignored --nocapture
+PACK=spain SEED=3 SEASONS=10 BUDGETS=1 MARKET=1 TICKETS=1 sim_core diag_long_career --ignored --nocapture
+PACK=turkey SEED=2 SEASONS=10 BUDGETS=1 MARKET=1 TICKETS=0 sim_core diag_long_career --ignored --nocapture
+PACK=turkey SEED=2 SEASONS=10 BUDGETS=1 MARKET=1 TICKETS=1 sim_core diag_long_career --ignored --nocapture
+PACK=turkey SEED=3 SEASONS=10 BUDGETS=1 MARKET=1 TICKETS=0 sim_core diag_long_career --ignored --nocapture
+PACK=turkey SEED=3 SEASONS=10 BUDGETS=1 MARKET=1 TICKETS=1 sim_core diag_long_career --ignored --nocapture
+PACK=turkey SEED=4 SEASONS=10 BUDGETS=1 MARKET=1 TICKETS=0 sim_core diag_long_career --ignored --nocapture
+PACK=turkey SEED=4 SEASONS=10 BUDGETS=1 MARKET=1 TICKETS=1 sim_core diag_long_career --ignored --nocapture
+PACK=france SEED=2 SEASONS=10 BUDGETS=1 MARKET=1 TICKETS=0 sim_core diag_long_career --ignored --nocapture
+PACK=france SEED=2 SEASONS=10 BUDGETS=1 MARKET=1 TICKETS=1 sim_core diag_long_career --ignored --nocapture
+PACK=italy SEED=1 SEASONS=10 BUDGETS=1 MARKET=1 TICKETS=0 sim_core diag_long_career --ignored --nocapture
