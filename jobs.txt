@@ -1,0 +1,5 @@
+sim-cli calibrate --pack england --rollovers 2 --contracts --development --seasons 10
+PACK=france SEASONS=10 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=1 sim_core diag_long_career --ignored --nocapture
+PACK=germany SEASONS=10 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=1 sim_core diag_long_career --ignored --nocapture
+PACK=turkey SEASONS=10 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=1 sim_core diag_long_career --ignored --nocapture
+SEED=1 SEASONS=10 BUDGETS=1 MARKET=1 STAFF=1 YOUTH=1 sim_core diag_long_career --ignored --nocapture

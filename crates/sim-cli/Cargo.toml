@@ -1,0 +1,13 @@
+[package]
+name = "sim-cli"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+clap.workspace = true
+serde_json.workspace = true
+sim-core = { path = "../sim-core" }
+sim-store = { path = "../sim-store" }
+
+[dev-dependencies]
+tempfile.workspace = true
