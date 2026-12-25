@@ -1,0 +1,17 @@
+SEASONS=12 sim_core diag_veterans --ignored --nocapture
+SEASONS=12 TL_D=6 TL_DP=1.75 TL_E=2 sim_core diag_veterans --ignored --nocapture
+SEASONS=12 TL_D=6 TL_DP=1.75 TL_E=0 sim_core diag_veterans --ignored --nocapture
+SEASONS=12 TL_D=4 TL_DP=1.75 TL_E=2 sim_core diag_veterans --ignored --nocapture
+SEASONS=12 TL_D=4 TL_DP=1.2 TL_E=2 sim_core diag_veterans --ignored --nocapture
+SEASONS=12 TL_D=4 TL_DP=1.75 TL_E=0 sim_core diag_veterans --ignored --nocapture
+SEASONS=12 TL_D=4 TL_DP=1.2 TL_E=0 sim_core diag_veterans --ignored --nocapture
+SEASONS=12 TL_D=3 TL_DP=1.2 TL_E=2 sim_core diag_veterans --ignored --nocapture
+SEASONS=12 TL_D=3 TL_DP=1.2 TL_E=0 sim_core diag_veterans --ignored --nocapture
+SEASONS=12 TL_D=2 TL_DP=1.2 TL_E=0 sim_core diag_veterans --ignored --nocapture
+SEASONS=12 TL_D=2 TL_DP=0.9 TL_E=0 sim_core diag_veterans --ignored --nocapture
+SEASONS=12 TL_D=3 TL_DP=0.9 TL_E=1 sim_core diag_veterans --ignored --nocapture
+SEASONS=12 TL_D=2 TL_DP=1.75 TL_E=0 sim_core diag_veterans --ignored --nocapture
+SEASONS=12 TL_D=1 TL_DP=1 TL_E=0 sim_core diag_veterans --ignored --nocapture
+SEASONS=12 TL_D=2 TL_DP=1.2 TL_E=1 sim_core diag_veterans --ignored --nocapture
+sim_core a_few_who_stop_become_coaches
+sim_core a_former_player_looks_for_a_post
