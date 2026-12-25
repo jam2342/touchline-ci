@@ -1,0 +1,149 @@
+{
+ "source": {
+  "venues": "Each club's current ground and city from its English Wikipedia article, taken in the desktop's second UI pass (December 2026)",
+  "colours": "Club primary and secondary colours, sampled from the crest and home kit by hand; approximate",
+  "note": "Club identity (ground, city, kit colours)."
+ },
+ "clubs": [
+  {
+   "code": "ARS",
+   "stadium": "Emirates Stadium",
+   "city": "London",
+   "home": "#ef0107",
+   "change": "#ffffff"
+  },
+  {
+   "code": "AVL",
+   "stadium": "Villa Park",
+   "city": "Birmingham",
+   "home": "#670e36",
+   "change": "#95bfe5"
+  },
+  {
+   "code": "BHA",
+   "stadium": "American Express Stadium",
+   "city": "Brighton",
+   "home": "#0057b8",
+   "change": "#ffffff"
+  },
+  {
+   "code": "BOU",
+   "stadium": "Vitality Stadium",
+   "city": "Bournemouth",
+   "home": "#d71920",
+   "change": "#111111"
+  },
+  {
+   "code": "BRE",
+   "stadium": "Gtech Community Stadium",
+   "city": "London",
+   "home": "#e30613",
+   "change": "#ffffff"
+  },
+  {
+   "code": "CHE",
+   "stadium": "Stamford Bridge",
+   "city": "London",
+   "home": "#034694",
+   "change": "#ffffff"
+  },
+  {
+   "code": "COV",
+   "stadium": "Coventry Building Society Arena",
+   "city": "Coventry",
+   "home": "#6cbfe8",
+   "change": "#ffffff"
+  },
+  {
+   "code": "CRY",
+   "stadium": "Selhurst Park",
+   "city": "London",
+   "home": "#1b458f",
+   "change": "#c4122e"
+  },
+  {
+   "code": "EVE",
+   "stadium": "Hill Dickinson Stadium",
+   "city": "Liverpool",
+   "home": "#003399",
+   "change": "#ffffff"
+  },
+  {
+   "code": "FUL",
+   "stadium": "Craven Cottage",
+   "city": "London",
+   "home": "#ffffff",
+   "change": "#111111"
+  },
+  {
+   "code": "HUL",
+   "stadium": "MKM Stadium",
+   "city": "Hull",
+   "home": "#f5a12d",
+   "change": "#111111"
+  },
+  {
+   "code": "IPS",
+   "stadium": "Portman Road",
+   "city": "Ipswich",
+   "home": "#2b5fad",
+   "change": "#ffffff"
+  },
+  {
+   "code": "LEE",
+   "stadium": "Elland Road",
+   "city": "Leeds",
+   "home": "#ffffff",
+   "change": "#1d428a"
+  },
+  {
+   "code": "LIV",
+   "stadium": "Anfield",
+   "city": "Liverpool",
+   "home": "#c8102e",
+   "change": "#ffffff"
+  },
+  {
+   "code": "MCI",
+   "stadium": "Etihad Stadium",
+   "city": "Manchester",
+   "home": "#6cabdd",
+   "change": "#1c2c5b"
+  },
+  {
+   "code": "MUN",
+   "stadium": "Old Trafford",
+   "city": "Manchester",
+   "home": "#da291c",
+   "change": "#ffffff"
+  },
+  {
+   "code": "NEW",
+   "stadium": "St James' Park",
+   "city": "Newcastle",
+   "home": "#241f20",
+   "change": "#ffffff"
+  },
+  {
+   "code": "NFO",
+   "stadium": "City Ground",
+   "city": "Nottingham",
+   "home": "#dd0000",
+   "change": "#ffffff"
+  },
+  {
+   "code": "SUN",
+   "stadium": "Stadium of Light",
+   "city": "Sunderland",
+   "home": "#eb172b",
+   "change": "#ffffff"
+  },
+  {
+   "code": "TOT",
+   "stadium": "Tottenham Hotspur Stadium",
+   "city": "London",
+   "home": "#ffffff",
+   "change": "#132257"
+  }
+ ]
+}
