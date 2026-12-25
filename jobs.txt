@@ -1,0 +1,9 @@
+SEED=1 SEASONS=12 sim_core diag_sponsors --ignored --nocapture
+SEED=2 SEASONS=12 sim_core diag_sponsors --ignored --nocapture
+SEED=3 SEASONS=12 sim_core diag_sponsors --ignored --nocapture
+PACK=germany SEASONS=12 sim_core diag_sponsors --ignored --nocapture
+PACK=france SEASONS=12 sim_core diag_sponsors --ignored --nocapture
+PACK=spain SEASONS=12 sim_core diag_sponsors --ignored --nocapture
+PACK=italy SEASONS=12 sim_core diag_sponsors --ignored --nocapture
+PACK=turkey SEASONS=12 sim_core diag_sponsors --ignored --nocapture
+SEASONS=12 BUDGETS=1 MARKET=1 RULES=1 OWNERS=1 sim_core diag_long_career --ignored --nocapture
