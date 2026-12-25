@@ -1,0 +1,9 @@
+BUDGETS=1 MARKET=1 SCOUTING=1 STAFF=1 YOUTH=1 SEASONS=12 SEED=1 OWNERS=0 sim_core diag_long_career --ignored --nocapture
+BUDGETS=1 MARKET=1 SCOUTING=1 STAFF=1 YOUTH=1 SEASONS=12 SEED=1 OWNERS=1 sim_core diag_long_career --ignored --nocapture
+BUDGETS=1 MARKET=1 SCOUTING=1 STAFF=1 YOUTH=1 SEASONS=12 SEED=2 OWNERS=0 sim_core diag_long_career --ignored --nocapture
+BUDGETS=1 MARKET=1 SCOUTING=1 STAFF=1 YOUTH=1 SEASONS=12 SEED=2 OWNERS=1 sim_core diag_long_career --ignored --nocapture
+BUDGETS=1 MARKET=1 SCOUTING=1 STAFF=1 YOUTH=1 SEASONS=12 PACK=france OWNERS=1 sim_core diag_long_career --ignored --nocapture
+BUDGETS=1 MARKET=1 SCOUTING=1 STAFF=1 YOUTH=1 SEASONS=12 PACK=spain OWNERS=1 sim_core diag_long_career --ignored --nocapture
+BUDGETS=1 MARKET=1 SCOUTING=1 STAFF=1 YOUTH=1 SEASONS=12 PACK=italy OWNERS=1 sim_core diag_long_career --ignored --nocapture
+BUDGETS=1 MARKET=1 SCOUTING=1 STAFF=1 YOUTH=1 SEASONS=12 PACK=turkey OWNERS=1 sim_core diag_long_career --ignored --nocapture
+sim_core two_seasons_of_sales_skip_and_rebuild_exactly --ignored --nocapture
