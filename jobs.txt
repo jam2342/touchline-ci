@@ -1,0 +1,4 @@
+SEASONS=8 SEED=1 sim_core diag_ideas_career --ignored --nocapture
+SEASONS=8 SEED=2 sim_core diag_ideas_career --ignored --nocapture
+SEASONS=8 SEED=3 sim_core diag_ideas_career --ignored --nocapture
+SEASONS=8 SEED=4 sim_core diag_ideas_career --ignored --nocapture
