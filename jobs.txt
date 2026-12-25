@@ -1,0 +1,2 @@
+sim_store the_crowds_page_adds_up
+sim_core crowds --include-ignored --nocapture
