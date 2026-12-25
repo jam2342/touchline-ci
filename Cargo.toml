@@ -1,0 +1,51 @@
+[workspace]
+members = ["crates/sim-core", "crates/sim-store", "crates/sim-cli"]
+exclude = ["app/src-tauri"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+chrono-tz = "0.10"
+clap = { version = "4.5", features = ["derive"] }
+rusqlite = { version = "0.37", features = ["backup", "bundled"] }
+getrandom = "0.4"
+libm = "0.2"
+rayon = "1"
+serde = { version = "1", features = ["derive"] }
+# Exact float parsing: a reloaded save must hold the same numbers it wrote (seeded
+# attributes, plans, checkpoints). The default parser is one bit off for about one float
+# in nine.
+serde_json = { version = "1", features = ["float_roundtrip"] }
+siphasher = "1"
+tempfile = "3"
+thiserror = "2"
+xxhash-rust = { version = "0.8", features = ["xxh3"] }
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
+
+# For work between releases: release code without the whole-program pass, and only what
+# changed is compiled again (33 s against 216 s for three files of sim-core on an M2). The
+# results are the same. `cargo test --profile work`, `cargo build --profile work`.
+[profile.work]
+inherits = "release"
+codegen-units = 16
+lto = "off"
+incremental = true
+
+# The simulation, the store and their libraries are optimised in development builds too
+# (with overflow checks and debug assertions on), so `target/debug/sim-cli` stays usable.
+# app/src-tauri/Cargo.toml repeats these: it is a workspace of its own.
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.dev.package.sim-core]
+opt-level = 3
+
+[profile.dev.package.sim-store]
+opt-level = 2

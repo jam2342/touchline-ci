@@ -1,0 +1,496 @@
+//! Spec 07 §5.23-§5.25: the board's objective, its confidence in the manager and the
+//! weekly sacking hazard (M4). Board model 1 is display only; under model 2 (the sackings
+//! rule) owners sack AI clubs' managers and appoint new ones, and under model 3 the
+//! manager's too.
+//!
+//! The board reads public information: the staff's estimates stand in for public
+//! ratings, and expected points come from `morale::expected_points` on those estimates.
+//! There are no finances, fans, cups, club identity or youth objectives yet, so the
+//! confidence index has two of spec 07's seven components, results and objective, at
+//! their default weights (0.38 and 0.20), and the rest count as neutral.
+
+use serde::{Deserialize, Serialize};
+
+use crate::SimInstant;
+
+/// The board model for new careers. 1: objectives, confidence and the sacking hazard,
+/// display only. 2: owners sack AI clubs' managers, a caretaker takes the side for two to
+/// five weeks, and a new manager brings his own philosophy. 3: the manager's own board
+/// judges him the same way, and a sacked manager goes looking for work (`crate::jobs`).
+pub const MODEL: u8 = 3;
+
+/// The board "forgives" this share of the cost of absences (spec 07 §5.24 `κ`).
+const FORGIVE: f64 = 0.6;
+/// The weight of expected points from chances on the results it judges (`ψ`).
+const XPOINTS: f64 = 0.25;
+/// The weekly step towards the confidence the results imply (`λ`; half-life 3.4 weeks).
+const STEP: f64 = 0.18;
+/// Results and objective weights (spec 07's defaults). The other five components
+/// (finance, style, youth, fans, cup) don't exist yet and count as neutral; renormalising
+/// these two to 1 made the board 1.7 times as volatile as the spec's.
+const WEIGHTS: [f64; 2] = [0.38, 0.20];
+/// The board's contentment with a side on expectation (`c* = 59.9`), fitted so the mean
+/// weekly confidence over a season is spec 07 §5.24's 58: confidence is concave in the
+/// components, so their noise pulls the mean below the value at expectation.
+const CONTENT: f64 = 0.2;
+/// Added to the sacking threshold `τ_eff`, fitted to spec 07 §5.25's 6-10 Premier League
+/// sackings a season while the severance and market terms are fixed priors.
+const THRESHOLD_FIT: f64 = 8.0;
+/// League games without a sacking at the start of a tenure (the honeymoon).
+pub const HONEYMOON: u32 = 10;
+/// A new manager's confidence (`c = 60`, average reputation).
+pub const START: f64 = 60.0;
+/// Spec 07 §5.25's hazard: `Λ = λ0·exp((τ − c)/s)`, capped.
+const HAZARD_BASE: f64 = 0.05;
+const HAZARD_SCALE: f64 = 6.0;
+const HAZARD_CAP: f64 = 0.6;
+/// Severance against revenue until finances exist: half the spec's full term.
+const SEVERANCE_TERM: f64 = 0.5;
+/// The manager market's availability until spec 09: neutral.
+const AVAILABILITY: f64 = 0.5;
+
+/// The owner's traits the board model reads (spec 07 §4.4's simple M4 owner).
+#[derive(Clone, Copy, Debug, PartialEq, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub struct Owner {
+    /// 0-1: how long he gives a manager.
+    pub patience: f64,
+    /// 0-1: how much he interferes.
+    pub meddling: f64,
+    /// 0-1: how high he sets the target.
+    pub ambition: f64,
+}
+
+/// A league match as the board judges it.
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub struct Game {
+    pub kickoff: SimInstant,
+    /// Points earned (before any adjustment), and expected points from the chances.
+    pub points: f64,
+    pub xpoints: f64,
+    /// Expected points with the club's usual side, and with the side it had available
+    /// (the usual side less its injured and suspended players, against the opponent's).
+    pub full: f64,
+    pub available: f64,
+}
+
+impl Game {
+    /// What the board expected of it: most of an absence's cost is forgiven.
+    pub fn expected(&self) -> f64 {
+        (1.0 - FORGIVE) * self.full + FORGIVE * self.available
+    }
+
+    /// The result it judges: mostly points, partly chances.
+    fn achieved(&self) -> f64 {
+        (1.0 - XPOINTS) * self.points + XPOINTS * self.xpoints
+    }
+
+    pub fn lost(&self) -> bool {
+        self.points == 0.0
+    }
+}
+
+/// The results component (spec 07 §5.24 `z_res`) after `games`, oldest first: the last 20
+/// at most, the last 12 at full weight, standardised and squashed, and blended with the
+/// prior 0 until 12 have been played.
+pub fn results(games: &[Game]) -> f64 {
+    let recent = &games[games.len().saturating_sub(20)..];
+    let (mut gap, mut weights) = (0.0, 0.0);
+    for (age, game) in recent.iter().rev().enumerate() {
+        let w = if age < 12 { 1.0 } else { 0.5 };
+        gap += w * (game.achieved() - game.expected());
+        weights += w * w;
+    }
+    if weights == 0.0 {
+        return 0.0;
+    }
+    let z = libm::tanh(gap / (1.25 * libm::sqrt(weights)) / 1.5);
+    z * (recent.len() as f64 / 12.0).min(1.0)
+}
+
+/// The objective component (`z_obj`): projected points against the target's.
+pub fn objective(projected: f64, target: f64) -> f64 {
+    libm::tanh((projected - target) / 6.0)
+}
+
+/// The points a finishing position takes, from spec 07's Premier League prior table
+/// (1st 86, 4th 70, 8th 55, 12th 47, 17th 38, 20th 28), interpolated, with the position
+/// placed on a 20-club scale and the points on the league's number of games.
+pub fn target_points(position: u8, clubs: usize, games: usize) -> f64 {
+    const TABLE: [(f64, f64); 6] = [(1.0, 86.0), (4.0, 70.0), (8.0, 55.0), (12.0, 47.0), (17.0, 38.0), (20.0, 28.0)];
+    let scaled = if clubs > 1 {
+        1.0 + (f64::from(position) - 1.0) * 19.0 / (clubs as f64 - 1.0)
+    } else {
+        1.0
+    };
+    let points = TABLE
+        .windows(2)
+        .find(|pair| scaled <= pair[1].0)
+        .map_or(TABLE[5].1, |pair| {
+            let (a, b) = (pair[0], pair[1]);
+            a.1 + (b.1 - a.1) * (scaled - a.0) / (b.0 - a.0)
+        });
+    points * games as f64 / 38.0
+}
+
+/// The points the board wants from the season. Spec 07 §5.24 reads `P_target` from a
+/// table of realised points by position, but realised points carry luck: the strongest
+/// side expects about 74 points and the champion takes about 86. So the target is the
+/// club's own expected points at full strength (its ranking), moved by the table's points
+/// between its ranking and the target position (the owner's push).
+pub fn season_target(expected: f64, rank: usize, target: u8, clubs: usize, games: usize) -> f64 {
+    let rank = u8::try_from(rank).unwrap_or(u8::MAX);
+    expected + target_points(target, clubs, games) - target_points(rank, clubs, games)
+}
+
+/// The target finishing position (spec 07 §5.23): the board's ranking of the club's
+/// strength (1 = strongest), less an ambitious owner's push. Wage bills join the ranking
+/// with spec 06's contracts.
+pub fn target_position(rank: usize, owner: Owner, clubs: usize) -> u8 {
+    let push = 2.0 * (owner.ambition - 0.5);
+    (rank as f64 - push).round().clamp(1.0, clubs as f64) as u8
+}
+
+/// The confidence the components imply (`c*`).
+pub fn implied(results: f64, objective: f64) -> f64 {
+    50.0 + 50.0 * libm::tanh(2.0 * (WEIGHTS[0] * results + WEIGHTS[1] * objective) + CONTENT)
+}
+
+/// One weekly update of the board's confidence.
+pub fn step(confidence: f64, implied: f64) -> f64 {
+    confidence + STEP * (implied - confidence)
+}
+
+/// The board's mood (spec 07 §5.24's bands), from best to worst.
+#[derive(Clone, Copy, Debug, Deserialize, Eq, Ord, PartialEq, PartialOrd, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub enum Band {
+    Delighted,
+    Satisfied,
+    Concerned,
+    UnderPressure,
+    Crisis,
+}
+
+impl Band {
+    pub fn of(confidence: f64) -> Self {
+        match confidence {
+            c if c >= 75.0 => Self::Delighted,
+            c if c >= 55.0 => Self::Satisfied,
+            c if c >= 40.0 => Self::Concerned,
+            c if c >= 25.0 => Self::UnderPressure,
+            _ => Self::Crisis,
+        }
+    }
+
+    pub fn label(self) -> &'static str {
+        match self {
+            Self::Delighted => "delighted",
+            Self::Satisfied => "satisfied",
+            Self::Concerned => "concerned",
+            Self::UnderPressure => "under pressure",
+            Self::Crisis => "crisis",
+        }
+    }
+}
+
+/// The confidence below which the owner starts to think about a change (spec 07 §5.25
+/// `τ_eff`). Severance and the manager market are neutral until finances and spec 09.
+pub fn threshold(owner: Owner) -> f64 {
+    THRESHOLD_FIT + 30.0 - 12.0 * (2.0 * (owner.patience - 0.5)) - 10.0 * SEVERANCE_TERM
+        + 8.0 * (2.0 * (AVAILABILITY - 0.5))
+        + 8.0 * owner.meddling
+}
+
+/// The chance of a sacking at a weekly review (spec 07 §5.25), outside the honeymoon.
+pub fn sack_chance(confidence: f64, owner: Owner) -> f64 {
+    let hazard = (HAZARD_BASE * libm::exp((threshold(owner) - confidence) / HAZARD_SCALE)).min(HAZARD_CAP);
+    1.0 - libm::exp(-hazard)
+}
+
+/// One week's review in a replay.
+#[derive(Clone, Copy, Debug, PartialEq, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub struct Week {
+    pub at: SimInstant,
+    pub confidence: f64,
+    pub results: f64,
+    pub objective: f64,
+    pub projected: f64,
+    /// The chance the owner would sack him this week (0 in the honeymoon, under a
+    /// caretaker or without a league match since the last review).
+    pub sack: f64,
+    /// The owner sacked him at this review (board model 2).
+    #[serde(skip_serializing_if = "std::ops::Not::not")]
+    pub sacked: bool,
+}
+
+/// One of the club's league fixtures in a season, in calendar order: its full-strength
+/// expectation, and the game once played.
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub struct Fixture {
+    pub kickoff: SimInstant,
+    pub full: f64,
+    pub game: Option<Game>,
+}
+
+/// Points at `at` plus the full-strength expectation of every match not yet played by
+/// then. A match played later counts at its expectation, not its fielded XI, so a later
+/// team sheet never changes an earlier review. Summed in calendar order, so a review's
+/// value never depends on how many matches had been played when it was replayed.
+pub fn projection(fixtures: &[Fixture], at: SimInstant) -> f64 {
+    fixtures.iter().fold(0.0, |total, fixture| {
+        total + match fixture.game.filter(|game| game.kickoff < at) {
+            Some(game) => game.points,
+            None => fixture.full,
+        }
+    })
+}
+
+/// The season's expected points at full strength, in calendar order.
+pub fn expected(fixtures: &[Fixture]) -> f64 {
+    fixtures.iter().fold(0.0, |total, fixture| total + fixture.full)
+}
+
+/// The manager in charge as the board sees him, carried from review to review and across
+/// seasons (spec 07 §5.24-§5.25).
+#[derive(Clone, Debug, PartialEq)]
+pub struct Tenure {
+    pub confidence: f64,
+    /// League games in charge, for the honeymoon.
+    pub games: u32,
+    /// When he took charge: the results the board judges him on start here.
+    pub since: SimInstant,
+    /// While a caretaker has the side, the appointment of the next manager.
+    pub caretaker_until: Option<SimInstant>,
+    /// His league defeats in a row, and whether the run rule has fired for this run.
+    pub streak: usize,
+    pub run_rule: bool,
+    /// His last 20 league games before this season: the results window runs on across
+    /// seasons.
+    pub recent: Vec<Game>,
+}
+
+impl Tenure {
+    /// The manager the career starts with.
+    pub fn first() -> Self {
+        Self::appointed(SimInstant::from_seconds(i64::MIN / 2))
+    }
+
+    /// A new manager appointed at `at` (spec 07 §5.24: `c = 60` at average reputation; a
+    /// fresh honeymoon and his own results).
+    pub fn appointed(at: SimInstant) -> Self {
+        Self {
+            confidence: START, games: 0, since: at, caretaker_until: None, streak: 0, run_rule: false,
+            recent: Vec::new(),
+        }
+    }
+}
+
+/// The board's weekly reviews over a season, from `confidence` at its start. `games` are
+/// the club's league matches played, oldest first, and `remaining` the expected points
+/// of those still to play at full strength, by kick-off. `tenure` is the number of league
+/// games the manager had before the season. Reviews fall on `mondays`. Nobody is sacked
+/// (board model 1).
+pub fn season(
+    owner: Owner,
+    target: f64,
+    confidence: f64,
+    tenure: u32,
+    games: &[Game],
+    remaining: &[(SimInstant, f64)],
+    mondays: &[SimInstant],
+) -> Vec<Week> {
+    let mut fixtures: Vec<Fixture> = games.iter()
+        .map(|game| Fixture { kickoff: game.kickoff, full: game.full, game: Some(*game) })
+        .chain(remaining.iter().map(|&(kickoff, full)| Fixture { kickoff, full, game: None }))
+        .collect();
+    fixtures.sort_by_key(|fixture| fixture.kickoff);
+    let mut tenure = Tenure { confidence, games: tenure, ..Tenure::first() };
+    reviews(|_| owner, target, &mut tenure, &fixtures, mondays, |_, _, _| None)
+}
+
+/// The season's reviews, carrying `tenure` through it and on to the next. At a review
+/// with a sacking chance, `sack(monday, chance, manager)` decides: `Some(appointment)`
+/// sacks him, and a caretaker has the side until the new manager arrives then (board
+/// model 2). The caretaker is never sacked, and the new manager is judged on his own
+/// results from his appointment, with his own honeymoon and run. `owner` is who has the
+/// club at each review.
+pub fn reviews(
+    owner: impl Fn(SimInstant) -> Owner,
+    target: f64,
+    tenure: &mut Tenure,
+    fixtures: &[Fixture],
+    mondays: &[SimInstant],
+    mut sack: impl FnMut(SimInstant, f64, &Tenure) -> Option<SimInstant>,
+) -> Vec<Week> {
+    let games: Vec<Game> = fixtures.iter().filter_map(|fixture| fixture.game).collect();
+    let mut weeks = Vec::with_capacity(mondays.len());
+    let mut last = 0;
+    for &monday in mondays {
+        let played = games.partition_point(|game| game.kickoff < monday);
+        // Six straight league defeats put him in crisis once a run, whenever in the week
+        // the sixth comes.
+        let mut crisis = false;
+        let mut manager_played = false;
+        for game in &games[last..played] {
+            if let Some(appointed) = tenure.caretaker_until.filter(|&at| at <= game.kickoff) {
+                *tenure = Tenure::appointed(appointed);
+            }
+            // A caretaker's games, and those before the manager arrived (the human
+            // manager's club's results before the career began), are not his.
+            if tenure.caretaker_until.is_some() || game.kickoff < tenure.since {
+                continue;
+            }
+            tenure.games += 1;
+            manager_played = true;
+            if game.lost() {
+                tenure.streak += 1;
+                if tenure.streak >= 6 && !tenure.run_rule {
+                    crisis = true;
+                    tenure.run_rule = true;
+                }
+            } else {
+                (tenure.streak, tenure.run_rule) = (0, false);
+            }
+        }
+        if let Some(appointed) = tenure.caretaker_until.filter(|&at| at <= monday) {
+            *tenure = Tenure::appointed(appointed);
+        }
+        let first = games[..played].partition_point(|game| game.kickoff < tenure.since);
+        let window: Vec<Game> = tenure.recent.iter().chain(&games[first..played]).copied().collect();
+        let projected = projection(fixtures, monday);
+        let (results, objective) = (results(&window), objective(projected, target));
+        let mut confidence = step(tenure.confidence, implied(results, objective));
+        if crisis {
+            confidence = confidence.min(24.0);
+        }
+        tenure.confidence = confidence;
+        last = played;
+        let judged = manager_played && tenure.caretaker_until.is_none() && tenure.games > HONEYMOON;
+        let chance = if judged { sack_chance(confidence, owner(monday)) } else { 0.0 };
+        let mut sacked = false;
+        if chance > 0.0
+            && let Some(appointment) = sack(monday, chance, &*tenure)
+        {
+            sacked = true;
+            tenure.caretaker_until = Some(appointment);
+            (tenure.streak, tenure.run_rule) = (0, false);
+        }
+        weeks.push(Week { at: monday, confidence, results, objective, projected, sack: chance, sacked });
+    }
+    // The games he played this season join his window for the next.
+    if tenure.caretaker_until.is_none() {
+        // Only the reviewed games: a club can play after its last review and before the
+        // manager's first match (League One's midweek round before the Fresh date).
+        let first = games[..last].partition_point(|game| game.kickoff < tenure.since);
+        let mut recent = std::mem::take(&mut tenure.recent);
+        recent.extend(games[first..last].iter().copied());
+        let keep = recent.len().saturating_sub(20);
+        tenure.recent = recent.split_off(keep);
+    }
+    weeks
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    const OWNER: Owner = Owner { patience: 0.5, meddling: 0.2, ambition: 0.5 };
+
+    fn games(points: impl Fn(usize) -> f64, n: usize) -> Vec<Game> {
+        (0..n)
+            .map(|k| Game {
+                kickoff: SimInstant::from_seconds((7 * k as i64 + 3) * 86_400),
+                points: points(k),
+                xpoints: points(k),
+                full: 1.4,
+                available: 1.4,
+            })
+            .collect()
+    }
+
+    fn mondays(n: usize) -> Vec<SimInstant> {
+        (1..=n).map(|k| SimInstant::from_seconds(7 * k as i64 * 86_400)).collect()
+    }
+
+    #[test]
+    fn a_manager_arriving_after_an_unreviewed_game_carries_nothing() {
+        // Five games, reviews after four, and the manager appointed after the fifth (a
+        // League One club's midweek round between its last review and the Fresh date).
+        let fixtures: Vec<Fixture> = games(|_| 1.0, 5).into_iter()
+            .map(|game| Fixture { kickoff: game.kickoff, full: game.full, game: Some(game) })
+            .collect();
+        let mut tenure = Tenure::appointed(SimInstant::from_seconds(35 * 86_400));
+        let weeks = reviews(|_| OWNER, 1.4 * 46.0, &mut tenure, &fixtures, &mondays(4), |_, _, _| None);
+        assert_eq!(weeks.len(), 4);
+        assert!(tenure.recent.is_empty());
+        assert_eq!(tenure.games, 0);
+    }
+
+    #[test]
+    fn a_side_on_expectation_keeps_the_board_settled() {
+        let on_target = games(|_| 1.4, 38);
+        assert!(results(&on_target).abs() < 1e-12);
+        let target = 1.4 * 38.0;
+        let weeks = season(OWNER, target, START, 0, &on_target, &[], &mondays(38));
+        let end = weeks.last().unwrap();
+        assert!((end.confidence - 59.9).abs() < 1.0, "{end:?}");
+        assert!(end.objective.abs() < 1e-9);
+    }
+
+    #[test]
+    fn results_move_confidence_and_a_losing_run_brings_risk() {
+        let target = 1.4 * 20.0;
+        let good = season(OWNER, target, START, 0, &games(|_| 2.5, 20), &[], &mondays(20));
+        let bad = season(OWNER, target, START, 0, &games(|_| 0.0, 20), &[], &mondays(20));
+        assert_eq!(Band::of(good.last().unwrap().confidence), Band::Delighted);
+        assert_eq!(Band::of(bad.last().unwrap().confidence), Band::Crisis);
+        // No risk in the honeymoon, then a real one.
+        assert!(bad[..10].iter().all(|week| week.sack == 0.0));
+        assert!(bad.last().unwrap().sack > 0.2, "{:?}", bad.last());
+        assert!(good.iter().all(|week| week.sack < 0.01));
+        // Absences are mostly forgiven.
+        let short = |available: f64| Game { available, ..games(|_| 1.0, 1)[0] };
+        assert!(results(&[short(1.0); 12]) > results(&[short(1.4); 12]));
+    }
+
+    #[test]
+    fn a_run_ending_midweek_counts_and_later_sheets_leave_earlier_reviews_alone() {
+        // Five defeats, a sixth on Wednesday, a win on Sunday: the Monday review still
+        // sees the run.
+        let mut played = games(|_| 0.0, 7);
+        for (k, game) in played.iter_mut().enumerate() {
+            game.kickoff = SimInstant::from_seconds(if k < 5 { 7 * k as i64 + 3 } else { 7 * 4 + 3 + 2 * (k as i64 - 4) } * 86_400);
+        }
+        played[6].points = 3.0;
+        let weeks = season(OWNER, 30.0, 80.0, 20, &played, &[], &mondays(6));
+        assert!(weeks.iter().any(|week| week.confidence <= 24.0), "{weeks:?}");
+        // A match played after a review counts there at its full-strength expectation,
+        // whatever XI later took the field.
+        let before = |available: f64| {
+            let mut later = games(|_| 1.0, 10);
+            later[9].available = available;
+            season(OWNER, 14.0, START, 0, &later, &[], &mondays(5))
+        };
+        assert_eq!(before(0.2), before(1.4));
+    }
+
+    #[test]
+    fn targets_follow_the_table_and_the_owner() {
+        assert_eq!(target_points(1, 20, 38), 86.0);
+        assert_eq!(target_points(20, 20, 38), 28.0);
+        assert!((target_points(10, 20, 38) - 51.0).abs() < 1e-9);
+        assert!((target_points(18, 18, 34) - 28.0 * 34.0 / 38.0).abs() < 1e-9);
+        let keen = Owner { ambition: 1.0, ..OWNER };
+        assert_eq!(target_position(5, OWNER, 20), 5);
+        assert_eq!(target_position(5, keen, 20), 4);
+        assert_eq!(target_position(1, keen, 20), 1);
+        // A patient owner waits longer.
+        let patient = Owner { patience: 0.9, ..OWNER };
+        assert!(sack_chance(30.0, patient) < sack_chance(30.0, OWNER));
+        // The target is his expectation, raised by the owner's push.
+        assert_eq!(season_target(60.0, 5, 5, 20, 38), 60.0);
+        assert!(season_target(60.0, 5, 4, 20, 38) > 60.0);
+    }
+}
