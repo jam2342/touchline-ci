@@ -1,0 +1,10 @@
+TL_B=-0.7 SEASONS=6 PACK=germany sim_core diag_world_health --ignored --nocapture
+TL_B=-0.7 SEASONS=6 PACK=france sim_core diag_world_health --ignored --nocapture
+TL_B=-0.7 SEASONS=6 PACK=spain sim_core diag_world_health --ignored --nocapture
+TL_B=-0.7 SEASONS=6 PACK=italy sim_core diag_world_health --ignored --nocapture
+TL_B=-0.7 SEASONS=6 PACK=turkey sim_core diag_world_health --ignored --nocapture
+TL_B=-0.85 SEASONS=6 PACK=germany sim_core diag_world_health --ignored --nocapture
+TL_B=-0.85 SEASONS=6 PACK=france sim_core diag_world_health --ignored --nocapture
+TL_B=-0.85 SEASONS=6 PACK=spain sim_core diag_world_health --ignored --nocapture
+TL_B=-0.85 SEASONS=6 PACK=italy sim_core diag_world_health --ignored --nocapture
+TL_B=-0.85 SEASONS=6 PACK=turkey sim_core diag_world_health --ignored --nocapture
