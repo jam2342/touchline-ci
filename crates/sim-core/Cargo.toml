@@ -1,0 +1,19 @@
+[package]
+name = "sim-core"
+version.workspace = true
+edition.workspace = true
+
+[features]
+# The machine's own maths, as careers had it before 29 December 2026 (`sim-core`'s fmath).
+system-maths = []
+
+[dependencies]
+chrono.workspace = true
+chrono-tz.workspace = true
+libm.workspace = true
+rayon.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+siphasher.workspace = true
+thiserror.workspace = true
+xxhash-rust.workspace = true
