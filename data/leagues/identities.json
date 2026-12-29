@@ -1,0 +1,4099 @@
+{
+ "clubs": [
+  {
+   "code": "ATH",
+   "city": "Bilbao",
+   "stadium": "Estadio San Mamés",
+   "home": "#d71935",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "OSA",
+   "city": "Pamplona",
+   "stadium": "Estadio El Sadar",
+   "home": "#ca172d",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ATM",
+   "city": "Madrid",
+   "stadium": "Estadio Riyadh Air Metropolitano",
+   "home": "#d62935",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ALA",
+   "city": "Vitoria-Gasteiz",
+   "stadium": "Campo de Fútbol de Mendizorrotza",
+   "home": "#1357b1",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ELC",
+   "city": "Elche",
+   "stadium": "Estadio Martínez Valero",
+   "home": "#19834a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BAR",
+   "city": "Barcelona",
+   "stadium": "Spotify Camp Nou",
+   "home": "#923554",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "GET",
+   "city": "Getafe",
+   "stadium": "Estadio Coliseum",
+   "home": "#0064b4",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "LEV",
+   "city": "Valencia",
+   "stadium": "Estadi Ciutat de València",
+   "home": "#a22952",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MAL",
+   "city": "Málaga",
+   "stadium": "Estadio La Rosaleda",
+   "home": "#60b9de",
+   "change": "#17233c"
+  },
+  {
+   "code": "CEL",
+   "city": "Vigo",
+   "stadium": "Estadio ABANCA Balaídos",
+   "home": "#79c3e6",
+   "change": "#17233c"
+  },
+  {
+   "code": "DEP",
+   "city": "A Coruña",
+   "stadium": "Estadio ABANCA-Riazor",
+   "home": "#1551a2",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ESP",
+   "city": "Cornellà de Llobregat",
+   "stadium": "Estadi Cornellà-El Prat",
+   "home": "#006bb5",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "RAY",
+   "city": "Madrid",
+   "stadium": "Campo de Fútbol de Vallecas",
+   "home": "#f3f3f3",
+   "change": "#17233c"
+  },
+  {
+   "code": "BET",
+   "city": "Seville",
+   "stadium": "Estadio La Cartuja de Sevilla",
+   "home": "#00954c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "RMA",
+   "city": "Madrid",
+   "stadium": "Bernabéu",
+   "home": "#fafafa",
+   "change": "#17233c"
+  },
+  {
+   "code": "RAC",
+   "city": "Santander",
+   "stadium": "Campos de Sport de El Sardinero",
+   "home": "#12794b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "RSO",
+   "city": "San Sebastián",
+   "stadium": "Reale Arena",
+   "home": "#1a61ad",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SEV",
+   "city": "Seville",
+   "stadium": "Estadio Ramón Sánchez-Pizjuán",
+   "home": "#ffffff",
+   "change": "#17233c"
+  },
+  {
+   "code": "VAL",
+   "city": "Valencia",
+   "stadium": "Camp de Mestalla",
+   "home": "#ffffff",
+   "change": "#17233c"
+  },
+  {
+   "code": "VIL",
+   "city": "Villarreal",
+   "stadium": "Estadio de la Cerámica",
+   "home": "#ffdf00",
+   "change": "#17233c"
+  },
+  {
+   "code": "MIL",
+   "city": "Milan",
+   "stadium": "San Siro",
+   "home": "#c3182b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MON",
+   "city": "Monza",
+   "stadium": "Stadio Brianteo",
+   "home": "#de1639",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "FIO",
+   "city": "Florence",
+   "stadium": "Stadio Artemio Franchi",
+   "home": "#592e8d",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ROM",
+   "city": "Rome",
+   "stadium": "Stadio Olimpico",
+   "home": "#90213a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ATA",
+   "city": "Bergamo",
+   "stadium": "New Balance Arena",
+   "home": "#135699",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BOL",
+   "city": "Bologna",
+   "stadium": "Stadio Renato Dall'Ara",
+   "home": "#a01c33",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "CAG",
+   "city": "Cagliari",
+   "stadium": "Unipol Domus",
+   "home": "#a52031",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "COM",
+   "city": "Como",
+   "stadium": "Stadio Giuseppe Sinigaglia",
+   "home": "#1d4d9e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "INT",
+   "city": "Milan",
+   "stadium": "Stadio Giuseppe Meazza",
+   "home": "#0051aa",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "FRO",
+   "city": "Frosinone",
+   "stadium": "Stadio Benito Stirpe",
+   "home": "#f6d028",
+   "change": "#17233c"
+  },
+  {
+   "code": "GEN",
+   "city": "Genoa",
+   "stadium": "Stadio Luigi Ferraris",
+   "home": "#92273a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "JUV",
+   "city": "Turin",
+   "stadium": "Allianz Stadium",
+   "home": "#181818",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "PAR",
+   "city": "Parma",
+   "stadium": "Stadio Ennio Tardini",
+   "home": "#ffffff",
+   "change": "#17233c"
+  },
+  {
+   "code": "LAZ",
+   "city": "Rome",
+   "stadium": "Stadio Olimpico",
+   "home": "#87c9ed",
+   "change": "#17233c"
+  },
+  {
+   "code": "NAP",
+   "city": "Naples",
+   "stadium": "Stadio Diego Armando Maradona",
+   "home": "#008cd2",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "TOR",
+   "city": "Turin",
+   "stadium": "Stadio Olimpico Grande Torino",
+   "home": "#801b30",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "LEC",
+   "city": "Lecce",
+   "stadium": "Stadio Via del Mare-Ettore Giardiniero",
+   "home": "#fed613",
+   "change": "#17233c"
+  },
+  {
+   "code": "SAS",
+   "city": "Reggio Emilia",
+   "stadium": "Mapei Stadium – Città del Tricolore",
+   "home": "#008643",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "UDI",
+   "city": "Udine",
+   "stadium": "Bluenergy Stadium",
+   "home": "#1e1e1e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "VEN",
+   "city": "Venice",
+   "stadium": "Stadio Pier Luigi Penzo",
+   "home": "#19211d",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "KOE",
+   "city": "Cologne",
+   "stadium": "RheinEnergieStadion",
+   "home": "#ffffff",
+   "change": "#17233c"
+  },
+  {
+   "code": "FCU",
+   "city": "Berlin",
+   "stadium": "Stadion An der Alten Försterei",
+   "home": "#d40021",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "M05",
+   "city": "Mainz",
+   "stadium": "MEWA Arena",
+   "home": "#d92135",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "B04",
+   "city": "Leverkusen",
+   "stadium": "BayArena",
+   "home": "#e52231",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BVB",
+   "city": "Dortmund",
+   "stadium": "Signal Iduna Park",
+   "home": "#fce300",
+   "change": "#17233c"
+  },
+  {
+   "code": "BMG",
+   "city": "Mönchengladbach",
+   "stadium": "Borussia-Park",
+   "home": "#ffffff",
+   "change": "#17233c"
+  },
+  {
+   "code": "SGE",
+   "city": "Frankfurt",
+   "stadium": "Deutsche Bank Park",
+   "home": "#191919",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "FCA",
+   "city": "Augsburg",
+   "stadium": "WWK Arena",
+   "home": "#fafafa",
+   "change": "#17233c"
+  },
+  {
+   "code": "FCB",
+   "city": "Munich",
+   "stadium": "Allianz Arena",
+   "home": "#dc052d",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "S04",
+   "city": "Gelsenkirchen",
+   "stadium": "Veltins-Arena",
+   "home": "#004996",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "HSV",
+   "city": "Hamburg",
+   "stadium": "Volksparkstadion",
+   "home": "#ffffff",
+   "change": "#17233c"
+  },
+  {
+   "code": "RBL",
+   "city": "Leipzig",
+   "stadium": "Red Bull Arena",
+   "home": "#fafafa",
+   "change": "#17233c"
+  },
+  {
+   "code": "SCF",
+   "city": "Freiburg im Breisgau",
+   "stadium": "Europa-Park Stadion",
+   "home": "#ce1c31",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SCP",
+   "city": "Paderborn",
+   "stadium": "Home Deluxe Arena",
+   "home": "#1263aa",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ELV",
+   "city": "Spiesen-Elversberg",
+   "stadium": "Waldstadion an der Kaiserlinde",
+   "home": "#fafafa",
+   "change": "#17233c"
+  },
+  {
+   "code": "SVW",
+   "city": "Bremen",
+   "stadium": "Weserstadion",
+   "home": "#14854c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "TSG",
+   "city": "Sinsheim",
+   "stadium": "PreZero Arena",
+   "home": "#17569c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "VFB",
+   "city": "Stuttgart",
+   "stadium": "MHPArena",
+   "home": "#ffffff",
+   "change": "#17233c"
+  },
+  {
+   "code": "AUX",
+   "city": "Auxerre",
+   "stadium": "Stade Abbé Deschamps",
+   "home": "#ffffff",
+   "change": "#17233c"
+  },
+  {
+   "code": "ASM",
+   "city": "Monaco",
+   "stadium": "Stade Louis II",
+   "home": "#ea1532",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ANG",
+   "city": "Angers",
+   "stadium": "Stade Raymond Kopa",
+   "home": "#212121",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "TRO",
+   "city": "Troyes",
+   "stadium": "Stade de l'Aube",
+   "home": "#1365aa",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "LOR",
+   "city": "Lorient",
+   "stadium": "Stade du Moustoir",
+   "home": "#f26b20",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "HAC",
+   "city": "Le Havre",
+   "stadium": "Stade Océane",
+   "home": "#6ca0ca",
+   "change": "#17233c"
+  },
+  {
+   "code": "LMS",
+   "city": "Le Mans",
+   "stadium": "Stade Marie-Marvingt",
+   "home": "#f0c022",
+   "change": "#17233c"
+  },
+  {
+   "code": "LIL",
+   "city": "Villeneuve-d'Ascq",
+   "stadium": "Stade Pierre-Mauroy",
+   "home": "#d6173e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "NIC",
+   "city": "Nice",
+   "stadium": "Allianz Riviera",
+   "home": "#b3192d",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "OLY",
+   "city": "Décines-Charpieu",
+   "stadium": "Groupama Stadium",
+   "home": "#ffffff",
+   "change": "#17233c"
+  },
+  {
+   "code": "OMC",
+   "city": "Marseille",
+   "stadium": "Stade Vélodrome",
+   "home": "#ffffff",
+   "change": "#17233c"
+  },
+  {
+   "code": "PFC",
+   "city": "Paris",
+   "stadium": "Stade Jean-Bouin",
+   "home": "#172e55",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "PSG",
+   "city": "Paris",
+   "stadium": "Parc des Princes",
+   "home": "#112855",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "STR",
+   "city": "Strasbourg",
+   "stadium": "Stade de la Meinau",
+   "home": "#0869bb",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "LEN",
+   "city": "Lens",
+   "stadium": "Stade Bollaert-Delelis",
+   "home": "#f6c722",
+   "change": "#17233c"
+  },
+  {
+   "code": "BST",
+   "city": "Brest",
+   "stadium": "Stade Francis-Le Blé",
+   "home": "#db1530",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "REN",
+   "city": "Rennes",
+   "stadium": "Roazhon Park",
+   "home": "#bc1d24",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "TOU",
+   "city": "Toulouse",
+   "stadium": "Stadium de Toulouse",
+   "home": "#644497",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ALN",
+   "city": "Alanya",
+   "stadium": "Alanya Oba Stadium",
+   "home": "#fc7520",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "AME",
+   "city": "Diyarbakır",
+   "stadium": "Diyarbakır Stadium",
+   "home": "#17853b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BAS",
+   "city": "Istanbul",
+   "stadium": "Başakşehir Fatih Terim Stadium",
+   "home": "#f17629",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BES",
+   "city": "Istanbul",
+   "stadium": "Tüpraş Stadium",
+   "home": "#191919",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "COR",
+   "city": "Çorum",
+   "stadium": "Çorum City Stadium",
+   "home": "#bd1f32",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ERZ",
+   "city": "Erzurum",
+   "stadium": "Kazım Karabekir Stadium",
+   "home": "#2586cd",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "EYU",
+   "city": "Istanbul",
+   "stadium": "Esenyurt Necmi Kadıoğlu Stadium",
+   "home": "#6d4198",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "FEN",
+   "city": "Istanbul",
+   "stadium": "Chobani Stadium",
+   "home": "#f5d51e",
+   "change": "#17233c"
+  },
+  {
+   "code": "GAL",
+   "city": "Istanbul",
+   "stadium": "Rams Park",
+   "home": "#ae1532",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "GAZ",
+   "city": "Gaziantep",
+   "stadium": "Gaziantep Stadium",
+   "home": "#d52235",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "GNC",
+   "city": "Yenimahalle",
+   "stadium": "Eryaman Stadium",
+   "home": "#c3152c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "GOZ",
+   "city": "Göztepe",
+   "stadium": "Gürsel Aksel Stadium",
+   "home": "#ffcf21",
+   "change": "#17233c"
+  },
+  {
+   "code": "KAS",
+   "city": "Istanbul",
+   "stadium": "Recep Tayyip Erdoğan Stadium",
+   "home": "#185390",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "KOC",
+   "city": "İzmit",
+   "stadium": "Kocaeli Stadium",
+   "home": "#12764b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "KON",
+   "city": "Konya",
+   "stadium": "Konya Metropolitan Municipality Stadium",
+   "home": "#008049",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "RIZ",
+   "city": "Rize",
+   "stadium": "Rize City Stadium",
+   "home": "#1e77bc",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SAM",
+   "city": "Samsun",
+   "stadium": "Samsun 19 Mayıs Stadium",
+   "home": "#d92133",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "TRA",
+   "city": "Trabzon",
+   "stadium": "Papara Park",
+   "home": "#7c1e44",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BIR",
+   "city": "Birmingham",
+   "stadium": "St Andrew's",
+   "home": "#1d3f94",
+   "change": "#ffffff"
+  },
+  {
+   "code": "BBR",
+   "city": "Blackburn",
+   "stadium": "Ewood Park",
+   "home": "#009ee0",
+   "change": "#ffffff"
+  },
+  {
+   "code": "BLT",
+   "city": "Bolton",
+   "stadium": "Toughsheet Community Stadium",
+   "home": "#ffffff",
+   "change": "#1b2a5a"
+  },
+  {
+   "code": "BRC",
+   "city": "Bristol",
+   "stadium": "Ashton Gate",
+   "home": "#e21a23",
+   "change": "#ffffff"
+  },
+  {
+   "code": "BUR",
+   "city": "Burnley",
+   "stadium": "Turf Moor",
+   "home": "#6c1d45",
+   "change": "#99d6ea"
+  },
+  {
+   "code": "CAR",
+   "city": "Cardiff",
+   "stadium": "Cardiff City Stadium",
+   "home": "#0070b5",
+   "change": "#ffffff"
+  },
+  {
+   "code": "CHA",
+   "city": "London",
+   "stadium": "The Valley",
+   "home": "#d4021d",
+   "change": "#ffffff"
+  },
+  {
+   "code": "DER",
+   "city": "Derby",
+   "stadium": "Pride Park Stadium",
+   "home": "#ffffff",
+   "change": "#111111"
+  },
+  {
+   "code": "LIN",
+   "city": "Lincoln",
+   "stadium": "Sincil Bank",
+   "home": "#e30613",
+   "change": "#ffffff"
+  },
+  {
+   "code": "MID",
+   "city": "Middlesbrough",
+   "stadium": "Riverside Stadium",
+   "home": "#e11b22",
+   "change": "#ffffff"
+  },
+  {
+   "code": "MLW",
+   "city": "London",
+   "stadium": "The Den",
+   "home": "#001d5e",
+   "change": "#ffffff"
+  },
+  {
+   "code": "NOR",
+   "city": "Norwich",
+   "stadium": "Carrow Road",
+   "home": "#fff200",
+   "change": "#00a650"
+  },
+  {
+   "code": "POR",
+   "city": "Portsmouth",
+   "stadium": "Fratton Park",
+   "home": "#001489",
+   "change": "#ffffff"
+  },
+  {
+   "code": "PNE",
+   "city": "Preston",
+   "stadium": "Deepdale",
+   "home": "#ffffff",
+   "change": "#0a2240"
+  },
+  {
+   "code": "QPR",
+   "city": "London",
+   "stadium": "Loftus Road",
+   "home": "#1d5ba4",
+   "change": "#ffffff"
+  },
+  {
+   "code": "SHU",
+   "city": "Sheffield",
+   "stadium": "Bramall Lane",
+   "home": "#ee2737",
+   "change": "#ffffff"
+  },
+  {
+   "code": "SOU",
+   "city": "Southampton",
+   "stadium": "St Mary's Stadium",
+   "home": "#d71920",
+   "change": "#ffffff"
+  },
+  {
+   "code": "STK",
+   "city": "Stoke-on-Trent",
+   "stadium": "bet365 Stadium",
+   "home": "#e03a3e",
+   "change": "#ffffff"
+  },
+  {
+   "code": "SWA",
+   "city": "Swansea",
+   "stadium": "Swansea.com Stadium",
+   "home": "#ffffff",
+   "change": "#121212"
+  },
+  {
+   "code": "WAT",
+   "city": "Watford",
+   "stadium": "Vicarage Road",
+   "home": "#fbee23",
+   "change": "#ed2127"
+  },
+  {
+   "code": "WBA",
+   "city": "West Bromwich",
+   "stadium": "The Hawthorns",
+   "home": "#122f67",
+   "change": "#ffffff"
+  },
+  {
+   "code": "WHU",
+   "city": "London",
+   "stadium": "London Stadium",
+   "home": "#7a263a",
+   "change": "#1bb1e7"
+  },
+  {
+   "code": "WOL",
+   "city": "Wolverhampton",
+   "stadium": "Molineux Stadium",
+   "home": "#fdb913",
+   "change": "#231f20"
+  },
+  {
+   "code": "WRE",
+   "city": "Wrexham",
+   "stadium": "Racecourse Ground",
+   "home": "#d71920",
+   "change": "#ffffff"
+  },
+  {
+   "code": "WIM",
+   "city": "London",
+   "stadium": "Plough Lane",
+   "home": "#0a2d6e",
+   "change": "#fff200"
+  },
+  {
+   "code": "BNS",
+   "city": "Barnsley",
+   "stadium": "Oakwell",
+   "home": "#d71920",
+   "change": "#ffffff"
+  },
+  {
+   "code": "BPL",
+   "city": "Blackpool",
+   "stadium": "Bloomfield Road",
+   "home": "#f68712",
+   "change": "#ffffff"
+  },
+  {
+   "code": "BRA",
+   "city": "Bradford",
+   "stadium": "Valley Parade",
+   "home": "#870e26",
+   "change": "#fdb913"
+  },
+  {
+   "code": "BRM",
+   "city": "London",
+   "stadium": "Hayes Lane",
+   "home": "#111111",
+   "change": "#ffffff"
+  },
+  {
+   "code": "BRT",
+   "city": "Burton upon Trent",
+   "stadium": "Pirelli Stadium",
+   "home": "#fdb913",
+   "change": "#111111"
+  },
+  {
+   "code": "CAM",
+   "city": "Cambridge",
+   "stadium": "Abbey Stadium",
+   "home": "#f5a12d",
+   "change": "#111111"
+  },
+  {
+   "code": "DON",
+   "city": "Doncaster",
+   "stadium": "Eco-Power Stadium",
+   "home": "#e2231a",
+   "change": "#ffffff"
+  },
+  {
+   "code": "HUD",
+   "city": "Huddersfield",
+   "stadium": "John Smith's Stadium",
+   "home": "#0e63ad",
+   "change": "#ffffff"
+  },
+  {
+   "code": "LEI",
+   "city": "Leicester",
+   "stadium": "King Power Stadium",
+   "home": "#003090",
+   "change": "#fdbe11"
+  },
+  {
+   "code": "LEY",
+   "city": "London",
+   "stadium": "Brisbane Road",
+   "home": "#e2231a",
+   "change": "#ffffff"
+  },
+  {
+   "code": "LUT",
+   "city": "Luton",
+   "stadium": "Kenilworth Road",
+   "home": "#f78f1e",
+   "change": "#002d62"
+  },
+  {
+   "code": "MTN",
+   "city": "Mansfield",
+   "stadium": "Field Mill",
+   "home": "#fdb913",
+   "change": "#0033a0"
+  },
+  {
+   "code": "MKD",
+   "city": "Milton Keynes",
+   "stadium": "Stadium MK",
+   "home": "#ffffff",
+   "change": "#c8102e"
+  },
+  {
+   "code": "NCO",
+   "city": "Nottingham",
+   "stadium": "Meadow Lane",
+   "home": "#111111",
+   "change": "#ffffff"
+  },
+  {
+   "code": "OXF",
+   "city": "Oxford",
+   "stadium": "Kassam Stadium",
+   "home": "#fdd116",
+   "change": "#002147"
+  },
+  {
+   "code": "PET",
+   "city": "Peterborough",
+   "stadium": "London Road",
+   "home": "#0061aa",
+   "change": "#ffffff"
+  },
+  {
+   "code": "PLY",
+   "city": "Plymouth",
+   "stadium": "Home Park",
+   "home": "#00553f",
+   "change": "#ffffff"
+  },
+  {
+   "code": "REA",
+   "city": "Reading",
+   "stadium": "Select Car Leasing Stadium",
+   "home": "#004494",
+   "change": "#ffffff"
+  },
+  {
+   "code": "SHW",
+   "city": "Sheffield",
+   "stadium": "Hillsborough",
+   "home": "#0e3fa1",
+   "change": "#ffffff"
+  },
+  {
+   "code": "STE",
+   "city": "Stevenage",
+   "stadium": "Lamex Stadium",
+   "home": "#e2231a",
+   "change": "#ffffff"
+  },
+  {
+   "code": "STP",
+   "city": "Stockport",
+   "stadium": "Edgeley Park",
+   "home": "#005daa",
+   "change": "#ffffff"
+  },
+  {
+   "code": "WIG",
+   "city": "Wigan",
+   "stadium": "Brick Community Stadium",
+   "home": "#0055a5",
+   "change": "#ffffff"
+  },
+  {
+   "code": "WYC",
+   "city": "High Wycombe",
+   "stadium": "Adams Park",
+   "home": "#8ac4f0",
+   "change": "#0a2240"
+  },
+  {
+   "code": "ACC",
+   "city": "Accrington",
+   "stadium": "Wham Stadium",
+   "home": "#c8102e",
+   "change": "#ffffff"
+  },
+  {
+   "code": "BTN",
+   "city": "London",
+   "stadium": "The Hive Stadium",
+   "home": "#f5a623",
+   "change": "#000000"
+  },
+  {
+   "code": "BRR",
+   "city": "Bristol",
+   "stadium": "Memorial Stadium",
+   "home": "#1d4f9c",
+   "change": "#ffffff"
+  },
+  {
+   "code": "CHT",
+   "city": "Cheltenham",
+   "stadium": "Whaddon Road",
+   "home": "#c8102e",
+   "change": "#1c2b4d"
+  },
+  {
+   "code": "CHF",
+   "city": "Chesterfield",
+   "stadium": "SMH Group Stadium",
+   "home": "#0b4ea2",
+   "change": "#ffffff"
+  },
+  {
+   "code": "COL",
+   "city": "Colchester",
+   "stadium": "JobServe Community Stadium",
+   "home": "#00529f",
+   "change": "#ffffff"
+  },
+  {
+   "code": "CRA",
+   "city": "Crawley",
+   "stadium": "Broadfield Stadium",
+   "home": "#c8102e",
+   "change": "#ffffff"
+  },
+  {
+   "code": "CRE",
+   "city": "Crewe",
+   "stadium": "Gresty Road",
+   "home": "#d71920",
+   "change": "#ffffff"
+  },
+  {
+   "code": "EXE",
+   "city": "Exeter",
+   "stadium": "St James Park",
+   "home": "#d71920",
+   "change": "#000000"
+  },
+  {
+   "code": "FLE",
+   "city": "Fleetwood",
+   "stadium": "Highbury Stadium",
+   "home": "#c8102e",
+   "change": "#ffffff"
+  },
+  {
+   "code": "GIL",
+   "city": "Gillingham",
+   "stadium": "Priestfield Stadium",
+   "home": "#1a3d8f",
+   "change": "#ffffff"
+  },
+  {
+   "code": "GRI",
+   "city": "Cleethorpes",
+   "stadium": "Blundell Park",
+   "home": "#000000",
+   "change": "#e30613"
+  },
+  {
+   "code": "NPT",
+   "city": "Newport",
+   "stadium": "Rodney Parade",
+   "home": "#f5a623",
+   "change": "#ffffff"
+  },
+  {
+   "code": "NTH",
+   "city": "Northampton",
+   "stadium": "Sixfields Stadium",
+   "home": "#7a003c",
+   "change": "#ffffff"
+  },
+  {
+   "code": "OLD",
+   "city": "Oldham",
+   "stadium": "Boundary Park",
+   "home": "#0055a5",
+   "change": "#ffffff"
+  },
+  {
+   "code": "PVA",
+   "city": "Stoke-on-Trent",
+   "stadium": "Vale Park",
+   "home": "#ffffff",
+   "change": "#fcd116"
+  },
+  {
+   "code": "ROC",
+   "city": "Rochdale",
+   "stadium": "Spotland",
+   "home": "#1b4ea1",
+   "change": "#ffffff"
+  },
+  {
+   "code": "ROT",
+   "city": "Rotherham",
+   "stadium": "New York Stadium",
+   "home": "#e2001a",
+   "change": "#ffffff"
+  },
+  {
+   "code": "SAL",
+   "city": "Salford",
+   "stadium": "Moor Lane",
+   "home": "#e4002b",
+   "change": "#ffffff"
+  },
+  {
+   "code": "SHR",
+   "city": "Shrewsbury",
+   "stadium": "New Meadow",
+   "home": "#003d7c",
+   "change": "#f5a623"
+  },
+  {
+   "code": "SWI",
+   "city": "Swindon",
+   "stadium": "County Ground",
+   "home": "#c8102e",
+   "change": "#ffffff"
+  },
+  {
+   "code": "TRN",
+   "city": "Birkenhead",
+   "stadium": "Prenton Park",
+   "home": "#ffffff",
+   "change": "#003b6f"
+  },
+  {
+   "code": "WAL",
+   "city": "Walsall",
+   "stadium": "Bescot Stadium",
+   "home": "#d71920",
+   "change": "#ffffff"
+  },
+  {
+   "code": "YOR",
+   "city": "York",
+   "stadium": "York Community Stadium",
+   "home": "#b30f1b",
+   "change": "#ffffff"
+  },
+  {
+   "code": "HDH",
+   "city": "Heidenheim",
+   "stadium": "Voith-Arena",
+   "home": "#e2001a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "FCK",
+   "city": "Kaiserslautern",
+   "stadium": "Fritz-Walter-Stadion",
+   "home": "#d71920",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "FCM",
+   "city": "Magdeburg",
+   "stadium": "Avnet Arena",
+   "home": "#1356a2",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "FCN",
+   "city": "Nuremberg",
+   "stadium": "Max-Morlock-Stadion",
+   "home": "#8b1c2c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "DSC",
+   "city": "Bielefeld",
+   "stadium": "Schüco-Arena",
+   "home": "#004c97",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SGD",
+   "city": "Dresden",
+   "stadium": "Rudolf-Harbig-Stadion",
+   "home": "#fdd500",
+   "change": "#17233c"
+  },
+  {
+   "code": "EBS",
+   "city": "Braunschweig",
+   "stadium": "Eintracht-Stadion",
+   "home": "#fdd100",
+   "change": "#1c3f95"
+  },
+  {
+   "code": "FCE",
+   "city": "Cottbus",
+   "stadium": "LEAG Energie Stadion",
+   "home": "#d4001f",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "FSP",
+   "city": "Hamburg",
+   "stadium": "Millerntor-Stadion",
+   "home": "#624030",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "H96",
+   "city": "Hanover",
+   "stadium": "Heinz von Heiden Arena",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BSC",
+   "city": "Berlin",
+   "stadium": "Olympiastadion",
+   "home": "#005ca9",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "KSV",
+   "city": "Kiel",
+   "stadium": "Holstein-Stadion",
+   "home": "#0a4595",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "KSC",
+   "city": "Karlsruhe",
+   "stadium": "BBBank Wildpark",
+   "home": "#0051a0",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "D98",
+   "city": "Darmstadt",
+   "stadium": "Merck-Stadion am Böllenfalltor",
+   "home": "#0a50a1",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SGF",
+   "city": "Fürth",
+   "stadium": "Sportpark Ronhof Thomas Sommer",
+   "home": "#ffffff",
+   "change": "#00703c"
+  },
+  {
+   "code": "BOC",
+   "city": "Bochum",
+   "stadium": "Vonovia Ruhrstadion",
+   "home": "#005ba4",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "OSN",
+   "city": "Osnabrück",
+   "stadium": "Stadion an der Bremer Brücke",
+   "home": "#5b2c83",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "WOB",
+   "city": "Wolfsburg",
+   "stadium": "Volkswagen Arena",
+   "home": "#65b32e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "FCS",
+   "city": "Saarbrücken",
+   "stadium": "Ludwigsparkstadion",
+   "home": "#005baa",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "AAC",
+   "city": "Aachen",
+   "stadium": "Tivoli",
+   "home": "#fdd100",
+   "change": "#17233c"
+  },
+  {
+   "code": "FCI",
+   "city": "Ingolstadt",
+   "stadium": "Audi Sportpark",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "F95",
+   "city": "Düsseldorf",
+   "stadium": "Merkur Spiel-Arena",
+   "home": "#e2001a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "FKO",
+   "city": "Cologne",
+   "stadium": "Südstadion",
+   "home": "#d71920",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "FCH",
+   "city": "Rostock",
+   "stadium": "Ostseestadion",
+   "home": "#0057a8",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SSV",
+   "city": "Regensburg",
+   "stadium": "Jahnstadion Regensburg",
+   "home": "#d4001f",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MSV",
+   "city": "Duisburg",
+   "stadium": "Schauinsland-Reisen-Arena",
+   "home": "#0a3a7e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "PMU",
+   "city": "Münster",
+   "stadium": "LVM-Preußenstadion",
+   "home": "#00703c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "RWE",
+   "city": "Essen",
+   "stadium": "Stadion an der Hafenstraße",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "VER",
+   "city": "Verl",
+   "stadium": "Sportclub Arena",
+   "home": "#111111",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SGS",
+   "city": "Aspach",
+   "stadium": "WIRmachenDRUCK Arena",
+   "home": "#d71920",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SVM",
+   "city": "Meppen",
+   "stadium": "Hänsch-Arena",
+   "home": "#004a99",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "WMA",
+   "city": "Mannheim",
+   "stadium": "Carl-Benz-Stadion",
+   "home": "#0054a6",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SWW",
+   "city": "Wiesbaden",
+   "stadium": "BRITA-Arena",
+   "home": "#c8102e",
+   "change": "#17233c"
+  },
+  {
+   "code": "TS2",
+   "city": "Sinsheim",
+   "stadium": "Dietmar-Hopp-Stadion",
+   "home": "#1961b5",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "HAV",
+   "city": "Hanover",
+   "stadium": "Eilenriedestadion",
+   "home": "#d71920",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "VB2",
+   "city": "Aspach",
+   "stadium": "WIRmachenDRUCK Arena",
+   "home": "#ffffff",
+   "change": "#d71920"
+  },
+  {
+   "code": "VIK",
+   "city": "Cologne",
+   "stadium": "Sportpark Höhenberg",
+   "home": "#b51f2e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "FWK",
+   "city": "Würzburg",
+   "stadium": "Akon Arena",
+   "home": "#d71920",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "M60",
+   "city": "Munich",
+   "stadium": "Grünwalder Stadion",
+   "home": "#6cabdd",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "CZJ",
+   "city": "Jena",
+   "stadium": "Ernst-Abbe-Sportfeld",
+   "home": "#00519e",
+   "change": "#fdd100"
+  },
+  {
+   "code": "BV2",
+   "city": "Dortmund",
+   "stadium": "Stadion Rote Erde",
+   "home": "#fce300",
+   "change": "#17233c"
+  },
+  {
+   "code": "DRO",
+   "city": "Drochtersen",
+   "stadium": "Kehdinger Stadion",
+   "home": "#d71920",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "AUE",
+   "city": "Aue",
+   "stadium": "eins-Erzgebirgsstadion",
+   "home": "#5b2a86",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "FSV",
+   "city": "Frankfurt",
+   "stadium": "BBBank Arena",
+   "home": "#111111",
+   "change": "#0a50a1"
+  },
+  {
+   "code": "FCG",
+   "city": "Gütersloh",
+   "stadium": "Heidewaldstadion",
+   "home": "#00703c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "HFC",
+   "city": "Halle",
+   "stadium": "Leuna-Chemie-Stadion",
+   "home": "#d71920",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "HA2",
+   "city": "Hanover",
+   "stadium": "Eilenriedestadion",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "HKA",
+   "city": "Kassel",
+   "stadium": "Auestadion",
+   "home": "#d71920",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "HOM",
+   "city": "Homburg",
+   "stadium": "Waldstadion Homburg",
+   "home": "#00703c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "JED",
+   "city": "Edewecht",
+   "stadium": "HASKAMP-Arena",
+   "home": "#00703c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "LOK",
+   "city": "Leipzig",
+   "stadium": "Bruno-Plache-Stadion",
+   "home": "#00519e",
+   "change": "#fdd100"
+  },
+  {
+   "code": "BM2",
+   "city": "Mönchengladbach",
+   "stadium": "Grenzlandstadion",
+   "home": "#ffffff",
+   "change": "#17233c"
+  },
+  {
+   "code": "FN2",
+   "city": "Nuremberg",
+   "stadium": "Max-Morlock-Platz",
+   "home": "#8b1c2c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "VFO",
+   "city": "Oldenburg",
+   "stadium": "Marschweg-Stadion",
+   "home": "#0a4595",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "PHL",
+   "city": "Lübeck",
+   "stadium": "Stadion an der Lohmühle",
+   "home": "#d71920",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "RWO",
+   "city": "Oberhausen",
+   "stadium": "Stadion Niederrhein",
+   "home": "#d71920",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "S42",
+   "city": "Gelsenkirchen",
+   "stadium": "Parkstadion",
+   "home": "#004996",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "S05",
+   "city": "Schweinfurt",
+   "stadium": "Sachs-Stadion",
+   "home": "#00703c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "TSH",
+   "city": "Haiger",
+   "stadium": "Sportzentrum Haarwasen",
+   "home": "#d71920",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ULM",
+   "city": "Ulm",
+   "stadium": "Donaustadion",
+   "home": "#ffffff",
+   "change": "#111111"
+  },
+  {
+   "code": "UHG",
+   "city": "Unterhaching",
+   "stadium": "Uhlsport Park",
+   "home": "#d71920",
+   "change": "#1c3f95"
+  },
+  {
+   "code": "FSZ",
+   "city": "Zwickau",
+   "stadium": "GGZ-Arena",
+   "home": "#d71920",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ANN",
+   "city": "Annecy",
+   "stadium": "Parc des Sports",
+   "home": "#d71920",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "USB",
+   "city": "Boulogne-sur-Mer",
+   "stadium": "Stade de la Libération",
+   "home": "#d5202a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "CLF",
+   "city": "Clermont-Ferrand",
+   "stadium": "Stade Gabriel-Montpied",
+   "home": "#b81d3a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "DIJ",
+   "city": "Dijon",
+   "stadium": "Stade Gaston Gérard",
+   "home": "#d0102c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "DUN",
+   "city": "Dunkirk",
+   "stadium": "Stade Marcel-Tribut",
+   "home": "#0a4c9a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "GRE",
+   "city": "Grenoble",
+   "stadium": "Stade des Alpes",
+   "home": "#1c4e9d",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "EAG",
+   "city": "Guingamp",
+   "stadium": "Stade de Roudourou",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "LAV",
+   "city": "Laval",
+   "stadium": "Stade Francis Le Basser",
+   "home": "#f26522",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MET",
+   "city": "Longeville-lès-Metz",
+   "stadium": "Stade Saint-Symphorien",
+   "home": "#7a1f3d",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MHS",
+   "city": "Montpellier",
+   "stadium": "Stade de la Mosson",
+   "home": "#f47b20",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ASN",
+   "city": "Tomblaine",
+   "stadium": "Stade Marcel-Picot",
+   "home": "#d5212e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "NTE",
+   "city": "Nantes",
+   "stadium": "Stade de la Beaujoire",
+   "home": "#f7d117",
+   "change": "#17233c"
+  },
+  {
+   "code": "PAU",
+   "city": "Pau",
+   "stadium": "Nouste Camp",
+   "home": "#ffd200",
+   "change": "#17233c"
+  },
+  {
+   "code": "RED",
+   "city": "Saint-Ouen",
+   "stadium": "Stade Bauer",
+   "home": "#1b7a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SDR",
+   "city": "Reims",
+   "stadium": "Stade Auguste-Delaune",
+   "home": "#d2122e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "RDZ",
+   "city": "Rodez",
+   "stadium": "Stade Paul-Lignon",
+   "home": "#c4161c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ASS",
+   "city": "Saint-Étienne",
+   "stadium": "Stade Geoffroy-Guichard",
+   "home": "#167a43",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SOC",
+   "city": "Montbéliard",
+   "stadium": "Stade Auguste-Bonal",
+   "home": "#f5c518",
+   "change": "#17233c"
+  },
+  {
+   "code": "AMI",
+   "city": "Amiens",
+   "stadium": "Stade de la Licorne",
+   "home": "#f2f2f2",
+   "change": "#17233c"
+  },
+  {
+   "code": "AAB",
+   "city": "Aubagne",
+   "stadium": "Stade de Lattre-de-Tassigny",
+   "home": "#1d5fa8",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SCB",
+   "city": "Furiani",
+   "stadium": "Stade Armand-Cesari",
+   "home": "#1356a2",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BBP",
+   "city": "Bourg-en-Bresse",
+   "stadium": "Stade Marcel-Verchère",
+   "home": "#1b4fa0",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SMC",
+   "city": "Caen",
+   "stadium": "Stade Michel-d'Ornano",
+   "home": "#173a7a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "CAS",
+   "city": "Cannes",
+   "stadium": "Stade Pierre-de-Coubertin",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "CON",
+   "city": "Concarneau",
+   "stadium": "Stade Guy-Piriou",
+   "home": "#1e5ba8",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "F91",
+   "city": "Fleury-Mérogis",
+   "stadium": "Essonne Stadium",
+   "home": "#d5202a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "RSY",
+   "city": "La Roche-sur-Yon",
+   "stadium": "Stade Henri-Desgrange",
+   "home": "#c81e2b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "PUY",
+   "city": "Le Puy-en-Velay",
+   "stadium": "Stade Charles-Massot",
+   "home": "#1a5c34",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ORL",
+   "city": "Orléans",
+   "stadium": "Stade de la Source",
+   "home": "#d71920",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "P13",
+   "city": "Paris",
+   "stadium": "Stade Charléty",
+   "home": "#1d3f8a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "QRM",
+   "city": "Rouen",
+   "stadium": "Stade Robert-Diochon",
+   "home": "#f2c200",
+   "change": "#17233c"
+  },
+  {
+   "code": "ROU",
+   "city": "Rouen",
+   "stadium": "Stade Robert-Diochon",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "UTL",
+   "city": "Thionville",
+   "stadium": "Stade de Guentrange",
+   "home": "#1f7a44",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "VAF",
+   "city": "Valenciennes",
+   "stadium": "Stade du Hainaut",
+   "home": "#d2122e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "VRS",
+   "city": "Versailles",
+   "stadium": "Stade Georges-Lefèvre",
+   "home": "#1b3a78",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "FCV",
+   "city": "Villefranche-sur-Saône",
+   "stadium": "Stade Armand Chouffet",
+   "home": "#1a56a5",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "LSM",
+   "city": "Saint-Maur-des-Fossés",
+   "stadium": "Stade Adolphe-Chéron",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "HAG",
+   "city": "Haguenau",
+   "stadium": "Parc des Sports",
+   "home": "#1d5fa8",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "EFA",
+   "city": "Feignies",
+   "stadium": "Complexe Didier-Eloy",
+   "home": "#1b4fa0",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "FUR",
+   "city": "Furiani",
+   "stadium": "Stade Erbajolo",
+   "home": "#14223f",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SPH",
+   "city": "Saint-Pryvé-Saint-Mesmin",
+   "stadium": "Stade du Grand Clos",
+   "home": "#1a7a48",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "DIE",
+   "city": "Dieppe",
+   "stadium": "Stade Jean-Dasnias",
+   "home": "#c4161c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "USC",
+   "city": "Créteil",
+   "stadium": "Stade Dominique-Duvauchelle",
+   "home": "#1e4e9c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BOR",
+   "city": "Borgo",
+   "stadium": "Complexe Paul Natali",
+   "home": "#163a70",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SBR",
+   "city": "Saint-Brieuc",
+   "stadium": "Stade Fred-Aubert",
+   "home": "#f2c200",
+   "change": "#17233c"
+  },
+  {
+   "code": "BAY",
+   "city": "Bayonne",
+   "stadium": "Stade Didier Deschamps",
+   "home": "#3f8fd0",
+   "change": "#17233c"
+  },
+  {
+   "code": "SMA",
+   "city": "Saint-Malo",
+   "stadium": "Stade de Marville",
+   "home": "#14284b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "LHV",
+   "city": "Les Herbiers",
+   "stadium": "Stade Massabielle",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ACF",
+   "city": "Angoulême",
+   "stadium": "Stade Camille-Lebon",
+   "home": "#1d4f9a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "DLF",
+   "city": "Dinan",
+   "stadium": "Stade du Clos Gastel",
+   "home": "#f1c400",
+   "change": "#17233c"
+  },
+  {
+   "code": "AVR",
+   "city": "Avranches",
+   "stadium": "Stade René-Fenouillère",
+   "home": "#173a7a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "CHY",
+   "city": "Chauray",
+   "stadium": "Stade municipal de Chauray",
+   "home": "#1a7a48",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "LBC",
+   "city": "Châteauroux",
+   "stadium": "Stade Gaston-Petit",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "NIM",
+   "city": "Nîmes",
+   "stadium": "Stade des Antonins",
+   "home": "#d71920",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BOF",
+   "city": "Bourges",
+   "stadium": "Stade Jacques-Rimbault",
+   "home": "#1d5fa8",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "RUM",
+   "city": "Rumilly",
+   "stadium": "Stade des Grangettes",
+   "home": "#b81d24",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "HYE",
+   "city": "Hyères",
+   "stadium": "Stade Perruc",
+   "home": "#1b4fa0",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "AND",
+   "city": "Andrézieux-Bouthéon",
+   "stadium": "Envol Stadium",
+   "home": "#1a56a5",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "IST",
+   "city": "Istres",
+   "stadium": "Stade Parsemain",
+   "home": "#5b2d82",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "GOA",
+   "city": "Chasselay",
+   "stadium": "Stade Ludovic Giuly",
+   "home": "#1c1c1c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ALB",
+   "city": "Albacete",
+   "stadium": "Estadio Carlos Belmonte",
+   "home": "#f4f4f4",
+   "change": "#17233c"
+  },
+  {
+   "code": "ALM",
+   "city": "Almería",
+   "stadium": "UD Almería Stadium",
+   "home": "#d3172e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ADR",
+   "city": "Encamp",
+   "stadium": "Nou Estadi Encamp",
+   "home": "#1b4aa0",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BGS",
+   "city": "Burgos",
+   "stadium": "Estadio El Plantío",
+   "home": "#f4f4f4",
+   "change": "#17233c"
+  },
+  {
+   "code": "CDZ",
+   "city": "Cádiz",
+   "stadium": "Nuevo Mirandilla",
+   "home": "#ffd800",
+   "change": "#17233c"
+  },
+  {
+   "code": "CTL",
+   "city": "Castellón de la Plana",
+   "stadium": "Estadio SkyFi Castàlia",
+   "home": "#1a1a1a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "CFO",
+   "city": "Vigo",
+   "stadium": "Estadio ABANCA Balaídos",
+   "home": "#79c3e6",
+   "change": "#17233c"
+  },
+  {
+   "code": "CEU",
+   "city": "Ceuta",
+   "stadium": "Estadio Alfonso Murube",
+   "home": "#f4f4f4",
+   "change": "#17233c"
+  },
+  {
+   "code": "COB",
+   "city": "Córdoba",
+   "stadium": "Estadio Nuevo Arcángel",
+   "home": "#0a8a4a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "EIB",
+   "city": "Eibar",
+   "stadium": "Estadio Municipal de Ipurua",
+   "home": "#1c4c9c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "EDE",
+   "city": "Elda",
+   "stadium": "Estadio Pepico Amat",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "GIR",
+   "city": "Girona",
+   "stadium": "Estadio Municipal de Montilivi",
+   "home": "#cd1f2f",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "GRA",
+   "city": "Granada",
+   "stadium": "Estadio Nuevo Los Cármenes",
+   "home": "#c9162b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "LPA",
+   "city": "Las Palmas",
+   "stadium": "Estadio Gran Canaria",
+   "home": "#ffdd00",
+   "change": "#17233c"
+  },
+  {
+   "code": "LGN",
+   "city": "Leganés",
+   "stadium": "Estadio Ontime Butarque",
+   "home": "#1d4f91",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MLL",
+   "city": "Palma",
+   "stadium": "Estadi Mallorca Son Moix",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ROV",
+   "city": "Oviedo",
+   "stadium": "Estadio Carlos Tartiere",
+   "home": "#174a9c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SAB",
+   "city": "Sabadell",
+   "stadium": "Nova Creu Alta",
+   "home": "#1f5fae",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "RSB",
+   "city": "San Sebastián",
+   "stadium": "Estadio Zubieta",
+   "home": "#1a61ad",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SPG",
+   "city": "Gijón",
+   "stadium": "Estadio El Molinón",
+   "home": "#d71920",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "TFE",
+   "city": "Santa Cruz de Tenerife",
+   "stadium": "Estadio Heliodoro Rodríguez López",
+   "home": "#f4f4f4",
+   "change": "#17233c"
+  },
+  {
+   "code": "VLL",
+   "city": "Valladolid",
+   "stadium": "Estadio Municipal José Zorrilla",
+   "home": "#5b2d8c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ARE",
+   "city": "Getxo",
+   "stadium": "Gobela",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BKD",
+   "city": "Barakaldo",
+   "stadium": "Lasesarre",
+   "home": "#f2c300",
+   "change": "#17233c"
+  },
+  {
+   "code": "CCR",
+   "city": "Cáceres",
+   "stadium": "Príncipe Felipe",
+   "home": "#007a45",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BAT",
+   "city": "Bilbao",
+   "stadium": "Lezama",
+   "home": "#d71935",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "CRI",
+   "city": "Coria",
+   "stadium": "La Isla",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "CUL",
+   "city": "León",
+   "stadium": "Estadio Reino de León",
+   "home": "#f4f4f4",
+   "change": "#17233c"
+  },
+  {
+   "code": "FAB",
+   "city": "Abegondo",
+   "stadium": "Cidade Deportiva de Abegondo",
+   "home": "#1551a2",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "EXD",
+   "city": "Almendralejo",
+   "stadium": "Francisco de la Hera",
+   "home": "#1f4e9b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "UDL",
+   "city": "Logroño",
+   "stadium": "Las Gaunas",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "LUG",
+   "city": "Lugo",
+   "stadium": "Anxo Carro",
+   "home": "#d5202b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MRD",
+   "city": "Mérida",
+   "stadium": "Estadio Romano",
+   "home": "#2a2a2a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MIR",
+   "city": "Miranda de Ebro",
+   "stadium": "Estadio Municipal de Anduva",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "OUR",
+   "city": "Ourense",
+   "stadium": "O Couto",
+   "home": "#b0122c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "PNF",
+   "city": "Ponferrada",
+   "stadium": "El Toralín",
+   "home": "#1e4ea1",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "PNT",
+   "city": "Pontevedra",
+   "stadium": "Pasarón",
+   "home": "#6b1f3a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "RFE",
+   "city": "Ferrol",
+   "stadium": "A Malata",
+   "home": "#009a44",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "AVI",
+   "city": "Avilés",
+   "stadium": "Román Suárez Puerta",
+   "home": "#f4f4f4",
+   "change": "#17233c"
+  },
+  {
+   "code": "RUI",
+   "city": "Irun",
+   "stadium": "Stadium Gal",
+   "home": "#f4f4f4",
+   "change": "#17233c"
+  },
+  {
+   "code": "UNI",
+   "city": "Salamanca",
+   "stadium": "Reina Sofía",
+   "home": "#1a1a1a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ZAM",
+   "city": "Zamora",
+   "stadium": "Ruta de la Plata",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "AGU",
+   "city": "Águilas",
+   "stadium": "El Rubial",
+   "home": "#1f5fae",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ALC",
+   "city": "Alcorcón",
+   "stadium": "Santo Domingo",
+   "home": "#f4c400",
+   "change": "#17233c"
+  },
+  {
+   "code": "ALG",
+   "city": "Algeciras",
+   "stadium": "Nuevo Mirador",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ATQ",
+   "city": "Antequera",
+   "stadium": "El Maulí",
+   "home": "#1b8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ATB",
+   "city": "Alcalá de Henares",
+   "stadium": "Centro Deportivo Alcalá de Henares",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "CTG",
+   "city": "Cartagena",
+   "stadium": "Cartagonova",
+   "home": "#1a1a1a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "EUR",
+   "city": "Barcelona",
+   "stadium": "Can Dragó",
+   "home": "#f4f4f4",
+   "change": "#17233c"
+  },
+  {
+   "code": "NAS",
+   "city": "Tarragona",
+   "stadium": "Nou Estadi",
+   "home": "#a6192e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "HCF",
+   "city": "Alicante",
+   "stadium": "José Rico Pérez",
+   "home": "#1f4fa0",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "HUE",
+   "city": "Huesca",
+   "stadium": "Estadio El Alcoraz",
+   "home": "#1b2f6b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "IBZ",
+   "city": "Ibiza",
+   "stadium": "Can Misses",
+   "home": "#5bb4e5",
+   "change": "#17233c"
+  },
+  {
+   "code": "JAE",
+   "city": "Jaén",
+   "stadium": "La Victoria",
+   "home": "#f4f4f4",
+   "change": "#17233c"
+  },
+  {
+   "code": "TRM",
+   "city": "Torremolinos",
+   "stadium": "El Pozuelo",
+   "home": "#0b7a3b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MUR",
+   "city": "Murcia",
+   "stadium": "Enrique Roca",
+   "home": "#b0122c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MJD",
+   "city": "Majadahonda",
+   "stadium": "Cerro del Espino",
+   "home": "#f4f4f4",
+   "change": "#17233c"
+  },
+  {
+   "code": "RMC",
+   "city": "Madrid",
+   "stadium": "Alfredo di Stéfano",
+   "home": "#fafafa",
+   "change": "#17233c"
+  },
+  {
+   "code": "SAN",
+   "city": "Barcelona",
+   "stadium": "Narcís Sala",
+   "home": "#f2c300",
+   "change": "#17233c"
+  },
+  {
+   "code": "TER",
+   "city": "Teruel",
+   "stadium": "Pinilla",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "VLB",
+   "city": "Villarreal",
+   "stadium": "Estadio de la Cerámica",
+   "home": "#ffdf00",
+   "change": "#17233c"
+  },
+  {
+   "code": "ZAR",
+   "city": "Zaragoza",
+   "stadium": "Ibercaja Stadium",
+   "home": "#f4f4f4",
+   "change": "#17233c"
+  },
+  {
+   "code": "OUC",
+   "city": "Ourense",
+   "stadium": "O Couto",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "DAB",
+   "city": "Vitoria",
+   "stadium": "Ciudad Deportiva José Luis Compañón",
+   "home": "#1357b1",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "OVV",
+   "city": "Oviedo",
+   "stadium": "El Requexón",
+   "home": "#174a9c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "CRX",
+   "city": "Corujo",
+   "stadium": "Campo do Vao",
+   "home": "#1f7a3e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "AMO",
+   "city": "Amorebieta-Echano",
+   "stadium": "Nuevo Urritxe",
+   "home": "#1f4fa0",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SES",
+   "city": "Sestao",
+   "stadium": "Las Llanas",
+   "home": "#1f6f3e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "EIV",
+   "city": "Eibar",
+   "stadium": "Instalaciones de Unbe",
+   "home": "#1c4c9c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "RYC",
+   "city": "Santander",
+   "stadium": "Instalaciones Nando Yosu",
+   "home": "#12794b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "OSP",
+   "city": "Pamplona",
+   "stadium": "Instalaciones Deportivas de Tajonar",
+   "home": "#ca172d",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "UTE",
+   "city": "Utebo",
+   "stadium": "Estadio Santa Ana",
+   "home": "#f4f4f4",
+   "change": "#17233c"
+  },
+  {
+   "code": "REU",
+   "city": "Reus",
+   "stadium": "Estadio Municipal de Reus",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "TUD",
+   "city": "Tudela",
+   "stadium": "Estadio Ciudad de Tudela",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BAC",
+   "city": "Sant Joan Despí",
+   "stadium": "Estadio Johan Cruyff",
+   "home": "#923554",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "GIB",
+   "city": "Girona",
+   "stadium": "Municipal Torres de Palau",
+   "home": "#cd1f2f",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "EBR",
+   "city": "Zaragoza",
+   "stadium": "El Carmen",
+   "home": "#1b4aa0",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "TRS",
+   "city": "Terrassa",
+   "stadium": "Olímpico de Terrassa",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ATL",
+   "city": "Palma",
+   "stadium": "Estadio Balear",
+   "home": "#1f4fa0",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MNR",
+   "city": "Llano del Beal",
+   "stadium": "Estadio Municipal Ángel Celdrán",
+   "home": "#1b4aa0",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "POB",
+   "city": "Sa Pobla",
+   "stadium": "Nou Camp Municipal de Sa Pobla",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ACY",
+   "city": "Alcoy",
+   "stadium": "Estadio El Collao",
+   "home": "#1f4fa0",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "UCM",
+   "city": "Murcia",
+   "stadium": "La Condomina",
+   "home": "#1c3f94",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ORI",
+   "city": "Orihuela",
+   "stadium": "Estadio Municipal Los Arcos",
+   "home": "#f2c300",
+   "change": "#17233c"
+  },
+  {
+   "code": "VAM",
+   "city": "Paterna",
+   "stadium": "Antonio Puchades",
+   "home": "#f4f4f4",
+   "change": "#17233c"
+  },
+  {
+   "code": "ITC",
+   "city": "Alicante",
+   "stadium": "Estadio Antonio Solana",
+   "home": "#1a1a1a",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ATS",
+   "city": "Sanlúcar de Barrameda",
+   "stadium": "Estadio El Palmar",
+   "home": "#0b7a3b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BTD",
+   "city": "Seville",
+   "stadium": "Ciudad Deportiva Luis del Sol",
+   "home": "#00954c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MBL",
+   "city": "Marbella",
+   "stadium": "Municipal Antonio Lorenzo Cuevas",
+   "home": "#f4f4f4",
+   "change": "#17233c"
+  },
+  {
+   "code": "SVA",
+   "city": "Seville",
+   "stadium": "Estadio Jesús Navas",
+   "home": "#ffffff",
+   "change": "#17233c"
+  },
+  {
+   "code": "XRZ",
+   "city": "Jerez de la Frontera",
+   "stadium": "Estadio Municipal de Chapín",
+   "home": "#1f4fa0",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "RCH",
+   "city": "Huelva",
+   "stadium": "Estadio Nuevo Colombino",
+   "home": "#4aa3dc",
+   "change": "#17233c"
+  },
+  {
+   "code": "TFB",
+   "city": "Santa Cruz de Tenerife",
+   "stadium": "Ciudad Deportiva Javier Pérez",
+   "home": "#f4f4f4",
+   "change": "#17233c"
+  },
+  {
+   "code": "LNR",
+   "city": "Linares",
+   "stadium": "Estadio Municipal de Linarejos",
+   "home": "#1f4fa0",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "GDL",
+   "city": "Guadalajara",
+   "stadium": "Estadio Pedro Escartín",
+   "home": "#5b2d8c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "TLV",
+   "city": "Talavera de la Reina",
+   "stadium": "Estadio El Prado",
+   "home": "#1f5fae",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SSR",
+   "city": "San Sebastián de los Reyes",
+   "stadium": "Municipal Nuevo Matapiñonera",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "CNQ",
+   "city": "Cuenca",
+   "stadium": "Complejo Deportivo La Fuensanta",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "NUM",
+   "city": "Soria",
+   "stadium": "Nuevo Los Pajaritos",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "GTF",
+   "city": "Getafe",
+   "stadium": "Ciudad Deportiva Fernando Santos de la Parra",
+   "home": "#0064b4",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ALK",
+   "city": "Alcalá de Henares",
+   "stadium": "Estadio Municipal El Val",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SGV",
+   "city": "Segovia",
+   "stadium": "Estadio Municipal de La Albuera",
+   "home": "#f4f4f4",
+   "change": "#17233c"
+  },
+  {
+   "code": "ANT",
+   "city": "Antalya",
+   "stadium": "Antalya Stadyumu",
+   "home": "#d52235",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BAN",
+   "city": "Bandırma",
+   "stadium": "Bandırma 17 Eylül",
+   "home": "#7a1f3d",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BPS",
+   "city": "Batman",
+   "stadium": "Batman Şehir Stadı",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BDR",
+   "city": "Bodrum",
+   "stadium": "Bodrum İlçe Stadyumu",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BLU",
+   "city": "Bolu",
+   "stadium": "Bolu Atatürk",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BRS",
+   "city": "Bursa",
+   "stadium": "Yüzüncü Yıl Atatürk Stadyumu",
+   "home": "#12764b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ERK",
+   "city": "Istanbul",
+   "stadium": "Esenler Erokspor Stadyumu",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "IGD",
+   "city": "Iğdır",
+   "stadium": "Aktepe Stadı",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ISP",
+   "city": "Istanbul",
+   "stadium": "Esenyurt Necmi Kadıoğlu Stadı",
+   "home": "#f5d51e",
+   "change": "#17233c"
+  },
+  {
+   "code": "KGM",
+   "city": "Istanbul",
+   "stadium": "Yusuf Ziya Öniş",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "KYS",
+   "city": "Kayseri",
+   "stadium": "Kayseri Büyükşehir Belediyesi Kadir Has Stadyumu",
+   "home": "#f5c518",
+   "change": "#17233c"
+  },
+  {
+   "code": "KEC",
+   "city": "Keçiören",
+   "stadium": "Aktepe Stadı",
+   "home": "#5b2a86",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MNS",
+   "city": "Manisa",
+   "stadium": "Manisa 19 Mayıs",
+   "home": "#191919",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MDN",
+   "city": "Mardin",
+   "stadium": "21 Kasım Şehir Stadı",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MUG",
+   "city": "Muğla",
+   "stadium": "Bodrum İlçe Stadyumu",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "PEN",
+   "city": "Pendik",
+   "stadium": "Pendik Stadı",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SRY",
+   "city": "Istanbul",
+   "stadium": "Yusuf Ziya Öniş",
+   "home": "#1551a2",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SIV",
+   "city": "Sivas",
+   "stadium": "4 Eylül Stadyumu",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "UMR",
+   "city": "Istanbul",
+   "stadium": "Ümraniye Belediyesi Şehir Stadyumu",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "VAN",
+   "city": "Van",
+   "stadium": "Spor Toto Akhisar Stadyumu",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "AKS",
+   "city": "Aksaray",
+   "stadium": "Dağılgan Stadı",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ADD",
+   "city": "Adana",
+   "stadium": "Yeni Adana Stadyumu",
+   "home": "#1f6fb8",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ALI",
+   "city": "Aliağa",
+   "stadium": "Aliağa Atatürk Stadı",
+   "home": "#f5d51e",
+   "change": "#17233c"
+  },
+  {
+   "code": "ASP",
+   "city": "Ankara",
+   "stadium": "Sincan 15 Temmuz Milli Birlik Stadı",
+   "home": "#1551a2",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ARN",
+   "city": "Arnavutköy",
+   "stadium": "Bolluca",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "CRL",
+   "city": "Çorlu",
+   "stadium": "General Basri Saran",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ELZ",
+   "city": "Elazığ",
+   "stadium": "Elazığ Atatürk Stadyumu",
+   "home": "#7a1f3d",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ERB",
+   "city": "Erbaa",
+   "stadium": "Erbaa İlçe",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "GEB",
+   "city": "Gebze",
+   "stadium": "Aleattin Kurt Stadı",
+   "home": "#1551a2",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "HTY",
+   "city": "Antakya",
+   "stadium": "Reyhanlı Tayfur Sökmen",
+   "home": "#7a1f3d",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "IKF",
+   "city": "İnegöl",
+   "stadium": "İnegöl İlçe Stadı",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ISB",
+   "city": "Isparta",
+   "stadium": "Isparta Atatürk Stadı",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "KST",
+   "city": "Kastamonu",
+   "stadium": "Gazi Stadı",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MEN",
+   "city": "Menemen",
+   "stadium": "Menemen İlçe Stadı",
+   "home": "#f5d51e",
+   "change": "#17233c"
+  },
+  {
+   "code": "MUS",
+   "city": "Muş",
+   "stadium": "Batman Şehir Stadı",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SUR",
+   "city": "Şanlıurfa",
+   "stadium": "11 Nisan Stadyumu",
+   "home": "#f5d51e",
+   "change": "#17233c"
+  },
+  {
+   "code": "SEB",
+   "city": "Akçaabat",
+   "stadium": "Ortahisar Yavuz Selim Stadı",
+   "home": "#7a1f3d",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SOM",
+   "city": "Soma",
+   "stadium": "Soma Nazım Yavuz",
+   "home": "#191919",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BNG",
+   "city": "Bingöl",
+   "stadium": "Yalova Atatürk",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "TRB",
+   "city": "Trabzon",
+   "stadium": "Ortahisar Yavuz Selim Stadı",
+   "home": "#7c1e44",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ORD",
+   "city": "Ordu",
+   "stadium": "19 Eylül Stadyumu",
+   "home": "#5b2a86",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ADA",
+   "city": "Adana",
+   "stadium": "Ali Hoşfikirer Stadı",
+   "home": "#f17629",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "AKD",
+   "city": "Ankara",
+   "stadium": "Etimesgut Belediyesi Atatürk Stadı",
+   "home": "#1551a2",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "AGC",
+   "city": "Ankara",
+   "stadium": "Eryaman Stadyumu",
+   "home": "#1f3a6b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BYC",
+   "city": "Istanbul",
+   "stadium": "Bayrampaşa Çetin Emeç",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ERN",
+   "city": "Erzincan",
+   "stadium": "Erzincan 13 Şubat Şehir Stadı",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "FTH",
+   "city": "Fethiye",
+   "stadium": "Fethiye İlçe",
+   "home": "#1f6fb8",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "INE",
+   "city": "İnegöl",
+   "stadium": "İnegöl İlçe Stadı",
+   "home": "#7a1f3d",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ISK",
+   "city": "İskenderun",
+   "stadium": "Sarıseki Fuat Tosyalı Spor Kompleksi",
+   "home": "#f17629",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "KMI",
+   "city": "Kahramanmaraş",
+   "stadium": "Kahramanmaraş Merkez Stadyumu",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "KRC",
+   "city": "Karacabey",
+   "stadium": "Karacabey M. Fehmi Gerçeker Stadı",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "KRK",
+   "city": "Kırklareli",
+   "stadium": "Edirne Şehir Stadı",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "KUT",
+   "city": "Kütahya",
+   "stadium": "Dumlupınar Stadı",
+   "home": "#1551a2",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SAK",
+   "city": "Adapazarı",
+   "stadium": "Yeni Sakarya Atatürk",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SRK",
+   "city": "Serik",
+   "stadium": "Isparta Atatürk Stadı",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "AGR",
+   "city": "Ağrı",
+   "stadium": "Vali Lütfü Yiğenoğlu",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "AYV",
+   "city": "Ayvalık",
+   "stadium": "Ayvalık Hüsnü Uğural",
+   "home": "#1551a2",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BLK",
+   "city": "Balıkesir",
+   "stadium": "Aliağa Atatürk Stadı",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BYS",
+   "city": "Bursa",
+   "stadium": "Minareli Çavuş Spor Tesisleri",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BCG",
+   "city": "Büyükçekmece",
+   "stadium": "Tepecik Şenol Güneş Stadı",
+   "home": "#1f6fb8",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "DIY",
+   "city": "Denizli",
+   "stadium": "Denizli Atatürk Stadı",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ERC",
+   "city": "Kayseri",
+   "stadium": "Kayseri Atatürk Spor Komp. Yan Açık Saha",
+   "home": "#1f3a6b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ESK",
+   "city": "Eskişehir",
+   "stadium": "Prof. Dr. Fethi Heper Stadyumu",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ETI",
+   "city": "Etimesgut",
+   "stadium": "Etimesgut Belediyesi Atatürk Stadı",
+   "home": "#1551a2",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "FAT",
+   "city": "Fatsa",
+   "stadium": "Fatsa İlçe Stadı",
+   "home": "#1551a2",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "GLT",
+   "city": "Istanbul",
+   "stadium": "Bayrampaşa Çetin Emeç",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "GMR",
+   "city": "İzmir",
+   "stadium": "Bornova Aziz Kocaoğlu Stadyumu",
+   "home": "#1551a2",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "KSK",
+   "city": "Karşıyaka",
+   "stadium": "Alsancak Mustafa Denizli Stadı",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ERE",
+   "city": "Karadeniz Ereğli",
+   "stadium": "Şehit Vefa Karakurdu",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "KSN",
+   "city": "Küçükçekmece",
+   "stadium": "İBB 100. Yıl Stadı",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MYS",
+   "city": "Malatya",
+   "stadium": "Yeni Malatya Stadyumu",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MZD",
+   "city": "Mazıdağı",
+   "stadium": "Kızıltepe İlçe",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "NGD",
+   "city": "Niğde",
+   "stadium": "Niğde 5 Şubat",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "OSM",
+   "city": "Osmaniye",
+   "stadium": "Cevdetiye 1 Nolu Saha",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SLF",
+   "city": "Silifke",
+   "stadium": "Silifke Şehir",
+   "home": "#1551a2",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SLV",
+   "city": "Silivri",
+   "stadium": "Silivri Müjdat Gürsu",
+   "home": "#1551a2",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "YAL",
+   "city": "Yalova",
+   "stadium": "Yalova Atatürk",
+   "home": "#1d8a4b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "YOZ",
+   "city": "Yozgat",
+   "stadium": "Yozgat Şehir Stadyumu",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ZON",
+   "city": "Zonguldak",
+   "stadium": "Karaelmas K. Köksal",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "AZZ",
+   "city": "Arezzo",
+   "stadium": "Stadio Città di Arezzo",
+   "home": "#8a1538",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ASC",
+   "city": "Ascoli Piceno",
+   "stadium": "Stadio Cino e Lillo Del Duca",
+   "home": "#111111",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "AVE",
+   "city": "Avellino",
+   "stadium": "Stadio Partenio-Adriano Lombardi",
+   "home": "#0a7a3b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BEN",
+   "city": "Benevento",
+   "stadium": "Stadio Ciro Vigorito",
+   "home": "#d61f26",
+   "change": "#f2c200"
+  },
+  {
+   "code": "CRR",
+   "city": "Carrara",
+   "stadium": "Stadio dei Marmi",
+   "home": "#f2c200",
+   "change": "#0b3d91"
+  },
+  {
+   "code": "CTZ",
+   "city": "Catanzaro",
+   "stadium": "Stadio Nicola Ceravolo",
+   "home": "#c8102e",
+   "change": "#f2c200"
+  },
+  {
+   "code": "CES",
+   "city": "Cesena",
+   "stadium": "Stadio Dino Manuzzi",
+   "home": "#f6f6f6",
+   "change": "#111111"
+  },
+  {
+   "code": "CMN",
+   "city": "Cremona",
+   "stadium": "Stadio Giovanni Zini",
+   "home": "#b01020",
+   "change": "#7a7a7a"
+  },
+  {
+   "code": "EMP",
+   "city": "Empoli",
+   "stadium": "Stadio Carlo Castellani",
+   "home": "#1f5fbf",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "HVE",
+   "city": "Verona",
+   "stadium": "Stadio Marcantonio Bentegodi",
+   "home": "#0b2a6f",
+   "change": "#f2c200"
+  },
+  {
+   "code": "JST",
+   "city": "Castellammare di Stabia",
+   "stadium": "Stadio Romeo Menti",
+   "home": "#f2c200",
+   "change": "#0b3d91"
+  },
+  {
+   "code": "MAN",
+   "city": "Mantua",
+   "stadium": "Stadio Danilo Martelli",
+   "home": "#f6f6f6",
+   "change": "#c8102e"
+  },
+  {
+   "code": "MOD",
+   "city": "Modena",
+   "stadium": "Stadio Alberto Braglia",
+   "home": "#f2c200",
+   "change": "#0b2a6f"
+  },
+  {
+   "code": "PAD",
+   "city": "Padua",
+   "stadium": "Stadio Euganeo",
+   "home": "#f6f6f6",
+   "change": "#c8102e"
+  },
+  {
+   "code": "PAL",
+   "city": "Palermo",
+   "stadium": "Stadio Renzo Barbera",
+   "home": "#f4a6c1",
+   "change": "#111111"
+  },
+  {
+   "code": "PIS",
+   "city": "Pisa",
+   "stadium": "Arena Garibaldi",
+   "home": "#0b2a6f",
+   "change": "#111111"
+  },
+  {
+   "code": "SMP",
+   "city": "Genoa",
+   "stadium": "Stadio Luigi Ferraris",
+   "home": "#1b4f9c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SUD",
+   "city": "Bolzano",
+   "stadium": "Stadio Marco Druso",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "VIC",
+   "city": "Vicenza",
+   "stadium": "Stadio Romeo Menti",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ENT",
+   "city": "Chiavari",
+   "stadium": "Stadio Comunale",
+   "home": "#6fb7e8",
+   "change": "#111111"
+  },
+  {
+   "code": "ABL",
+   "city": "Zanica",
+   "stadium": "AlbinoLeffe Stadium",
+   "home": "#1f5fbf",
+   "change": "#6fb7e8"
+  },
+  {
+   "code": "ACI",
+   "city": "Sesto San Giovanni",
+   "stadium": "Stadio Ernesto Breda",
+   "home": "#f28c28",
+   "change": "#0b2a6f"
+  },
+  {
+   "code": "ARZ",
+   "city": "Arzignano",
+   "stadium": "Stadio Tommaso Dal Molin",
+   "home": "#f2c200",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "CPI",
+   "city": "Carpi",
+   "stadium": "Stadio Sandro Cabassi",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "CIT",
+   "city": "Cittadella",
+   "stadium": "Stadio Pier Cesare Tombolato",
+   "home": "#7a1f2b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "DES",
+   "city": "Ospitaletto",
+   "stadium": "Stadio Gino Corioni",
+   "home": "#1f5fbf",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "DOL",
+   "city": "Feltre",
+   "stadium": "Stadio Zugni Tauro",
+   "home": "#111111",
+   "change": "#6fb7e8"
+  },
+  {
+   "code": "FOL",
+   "city": "Carate Brianza",
+   "stadium": "Stadio XXV Aprile",
+   "home": "#1f5fbf",
+   "change": "#f2c200"
+  },
+  {
+   "code": "GIA",
+   "city": "Gorgonzola",
+   "stadium": "Stadio Città di Gorgonzola",
+   "home": "#1f5fbf",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "JNG",
+   "city": "Alessandria",
+   "stadium": "Stadio Giuseppe Moccagatta",
+   "home": "#f6f6f6",
+   "change": "#111111"
+  },
+  {
+   "code": "LCO",
+   "city": "Lecco",
+   "stadium": "Stadio Rigamonti-Ceppi",
+   "home": "#1a73c7",
+   "change": "#6fb7e8"
+  },
+  {
+   "code": "LUM",
+   "city": "Lumezzane",
+   "stadium": "Stadio Tullio Saleri",
+   "home": "#c8102e",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "NOV",
+   "city": "Novara",
+   "stadium": "Stadio Silvio Piola",
+   "home": "#1f5fbf",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "OSL",
+   "city": "Ospitaletto",
+   "stadium": "Stadio Gino Corioni",
+   "home": "#f28c28",
+   "change": "#0b2a6f"
+  },
+  {
+   "code": "PER",
+   "city": "Crema",
+   "stadium": "Stadio Giuseppe Voltini",
+   "home": "#f2c200",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "PVE",
+   "city": "Vercelli",
+   "stadium": "Stadio Silvio Piola",
+   "home": "#f6f6f6",
+   "change": "#111111"
+  },
+  {
+   "code": "RNT",
+   "city": "Carate Brianza",
+   "stadium": "Stadio XXV Aprile",
+   "home": "#111111",
+   "change": "#1a73c7"
+  },
+  {
+   "code": "TRE",
+   "city": "Trento",
+   "stadium": "Stadio Briamasco",
+   "home": "#f2c200",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "TVS",
+   "city": "Treviso",
+   "stadium": "Stadio Omobono Tenni",
+   "home": "#6fb7e8",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "UBR",
+   "city": "Brescia",
+   "stadium": "Stadio Mario Rigamonti",
+   "home": "#1b4f9c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "AT2",
+   "city": "Caravaggio",
+   "stadium": "Stadio Comunale di Caravaggio",
+   "home": "#135699",
+   "change": "#111111"
+  },
+  {
+   "code": "CMP",
+   "city": "Campobasso",
+   "stadium": "Stadio Antonio Molinari",
+   "home": "#c8102e",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "FRL",
+   "city": "Forlì",
+   "stadium": "Stadio Tullo Morgagni",
+   "home": "#f6f6f6",
+   "change": "#c8102e"
+  },
+  {
+   "code": "GRO",
+   "city": "Grosseto",
+   "stadium": "Stadio Carlo Zecchini",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "GUB",
+   "city": "Gubbio",
+   "stadium": "Stadio Pietro Barbetti",
+   "home": "#c8102e",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "GUI",
+   "city": "Guidonia Montecelio",
+   "stadium": "Stadio Comunale di Guidonia Montecelio",
+   "home": "#c8102e",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "LAT",
+   "city": "Latina",
+   "stadium": "Stadio Domenico Francioni",
+   "home": "#111111",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "LVN",
+   "city": "Livorno",
+   "stadium": "Stadio Armando Picchi",
+   "home": "#7a1f2b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "OST",
+   "city": "Ostia",
+   "stadium": "Stadio Pasquale Giannattasio",
+   "home": "#7a2d8c",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "PGA",
+   "city": "Perugia",
+   "stadium": "Stadio Renato Curi",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "PSC",
+   "city": "Pescara",
+   "stadium": "Stadio Adriatico – Giovanni Cornacchia",
+   "home": "#6fb7e8",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "PIA",
+   "city": "Piancastagnaio",
+   "stadium": "Stadio Comunale di Piancastagnaio",
+   "home": "#f6f6f6",
+   "change": "#111111"
+  },
+  {
+   "code": "PIN",
+   "city": "Pineto",
+   "stadium": "Stadio Pavone-Mariani",
+   "home": "#f6f6f6",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "RAV",
+   "city": "Ravenna",
+   "stadium": "Stadio Bruno Benelli",
+   "home": "#f2c200",
+   "change": "#c8102e"
+  },
+  {
+   "code": "RGN",
+   "city": "Reggio Emilia",
+   "stadium": "Mapei Stadium - Città del Tricolore",
+   "home": "#7a1f2b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SBD",
+   "city": "San Benedetto del Tronto",
+   "stadium": "Stadio Riviera delle Palme",
+   "home": "#c8102e",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "SPE",
+   "city": "La Spezia",
+   "stadium": "Stadio Alberto Picco",
+   "home": "#f6f6f6",
+   "change": "#111111"
+  },
+  {
+   "code": "TRR",
+   "city": "Sassari",
+   "stadium": "Stadio Vanni Sanna",
+   "home": "#c8102e",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "VAD",
+   "city": "Sestri Levante",
+   "stadium": "Stadio Giuseppe Sivori",
+   "home": "#c8102e",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "VPE",
+   "city": "Pesaro",
+   "stadium": "Stadio Tonino Benelli",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ALT",
+   "city": "Altamura",
+   "stadium": "Stadio Antonio D'Angelo",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "CER",
+   "city": "Cerignola",
+   "stadium": "Stadio Domenico Monterisi",
+   "home": "#f2c200",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "BRI",
+   "city": "Bari",
+   "stadium": "Stadio San Nicola",
+   "home": "#f6f6f6",
+   "change": "#c8102e"
+  },
+  {
+   "code": "BTT",
+   "city": "Barletta",
+   "stadium": "Stadio Cosimo Puttilli",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "CSR",
+   "city": "Casarano",
+   "stadium": "Stadio Giuseppe Capozza",
+   "home": "#c8102e",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "CST",
+   "city": "Caserta",
+   "stadium": "Stadio Alberto Pinto",
+   "home": "#c8102e",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "CTA",
+   "city": "Catania",
+   "stadium": "Stadio Angelo Massimino",
+   "home": "#c8102e",
+   "change": "#1a73c7"
+  },
+  {
+   "code": "CVS",
+   "city": "Cava de' Tirreni",
+   "stadium": "Stadio Simonetta Lamberti",
+   "home": "#1f5fbf",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "COS",
+   "city": "Cosenza",
+   "stadium": "Stadio San Vito-Gigi Marulla",
+   "home": "#c8102e",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "CRT",
+   "city": "Crotone",
+   "stadium": "Stadio Ezio Scida",
+   "home": "#c8102e",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "FOG",
+   "city": "Foggia",
+   "stadium": "Stadio Pino Zaccheria",
+   "home": "#c8102e",
+   "change": "#111111"
+  },
+  {
+   "code": "GGL",
+   "city": "Giugliano in Campania",
+   "stadium": "Stadio Alberto De Cristofaro",
+   "home": "#f2c200",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "IN2",
+   "city": "Sesto San Giovanni",
+   "stadium": "Stadio Ernesto Breda",
+   "home": "#1b4f9c",
+   "change": "#111111"
+  },
+  {
+   "code": "MNP",
+   "city": "Monopoli",
+   "stadium": "Stadio Vito Simone Veneziani",
+   "home": "#f6f6f6",
+   "change": "#0a7a3b"
+  },
+  {
+   "code": "PIC",
+   "city": "Picerno",
+   "stadium": "Stadio Donato Curcio",
+   "home": "#c8102e",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "POT",
+   "city": "Potenza",
+   "stadium": "Stadio Alfredo Viviani",
+   "home": "#c8102e",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "SLR",
+   "city": "Salerno",
+   "stadium": "Stadio Arechi",
+   "home": "#7a1f2b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SVO",
+   "city": "Torre Annunziata",
+   "stadium": "Stadio Alfredo Giraud",
+   "home": "#f6f6f6",
+   "change": "#111111"
+  },
+  {
+   "code": "SCA",
+   "city": "Scafati",
+   "stadium": "Stadio Giovanni Vitiello",
+   "home": "#f2c200",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "SRR",
+   "city": "Sorrento",
+   "stadium": "Stadio Italia",
+   "home": "#c8102e",
+   "change": "#111111"
+  },
+  {
+   "code": "ACB",
+   "city": "Bra",
+   "stadium": "Stadio Attilio Bravi",
+   "home": "#f2c200",
+   "change": "#c8102e"
+  },
+  {
+   "code": "LIG",
+   "city": "Genoa",
+   "stadium": "Stadio Ligorna",
+   "home": "#1f5fbf",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "BIE",
+   "city": "Biella",
+   "stadium": "Stadio La Marmora-Pozzo",
+   "home": "#f6f6f6",
+   "change": "#111111"
+  },
+  {
+   "code": "SLE",
+   "city": "Sestri Levante",
+   "stadium": "Stadio Giuseppe Sivori",
+   "home": "#c8102e",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "VVR",
+   "city": "Verona",
+   "stadium": "Stadio Mario Gavagnin-Sinibaldo Nocini",
+   "home": "#c8102e",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "PCZ",
+   "city": "Piacenza",
+   "stadium": "Stadio Leonardo Garilli",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "CHI",
+   "city": "Verona",
+   "stadium": "Stadio Aldo Olivieri",
+   "home": "#f2c200",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "PPZ",
+   "city": "Palazzolo sull'Oglio",
+   "stadium": "Stadio Comunale",
+   "home": "#1f5fbf",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "TRI",
+   "city": "Trieste",
+   "stadium": "Stadio Nereo Rocco",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "LEG",
+   "city": "Legnago",
+   "stadium": "Stadio Mario Sandrini",
+   "home": "#f6f6f6",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "CLO",
+   "city": "Chioggia",
+   "stadium": "Stadio Aldo e Dino Ballarin",
+   "home": "#c8102e",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "BLG",
+   "city": "Precenicco",
+   "stadium": "Campo Comunale",
+   "home": "#f2c200",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "PPA",
+   "city": "Busto Arsizio",
+   "stadium": "Stadio Carlo Speroni",
+   "home": "#f6f6f6",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "PTD",
+   "city": "Pontedera",
+   "stadium": "Stadio Ettore Mannucci",
+   "home": "#7a1f2b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "LTG",
+   "city": "Brescello",
+   "stadium": "Stadio Volante Levantini",
+   "home": "#f6f6f6",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "PST",
+   "city": "Pistoia",
+   "stadium": "Stadio Marcello Melani",
+   "home": "#f28c28",
+   "change": "#111111"
+  },
+  {
+   "code": "PRA",
+   "city": "Prato",
+   "stadium": "Stadio Lungobisenzio",
+   "home": "#1f5fbf",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "TAU",
+   "city": "Altopascio",
+   "stadium": "Stadio Comunale",
+   "home": "#f2c200",
+   "change": "#111111"
+  },
+  {
+   "code": "SIE",
+   "city": "Siena",
+   "stadium": "Stadio Artemio Franchi",
+   "home": "#f6f6f6",
+   "change": "#111111"
+  },
+  {
+   "code": "SRV",
+   "city": "Seravezza",
+   "stadium": "Stadio Buon Riposo",
+   "home": "#0a7a3b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "ANC",
+   "city": "Ancona",
+   "stadium": "Stadio del Conero",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "TMO",
+   "city": "Teramo",
+   "stadium": "Stadio Gaetano Bonolis",
+   "home": "#c8102e",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "AAS",
+   "city": "Venarotta",
+   "stadium": "Stadio Antonio Di Ridolfi",
+   "home": "#1f5fbf",
+   "change": "#f2c200"
+  },
+  {
+   "code": "NTR",
+   "city": "Mosciano Sant'Angelo",
+   "stadium": "Campo Mario Rodi",
+   "home": "#c8102e",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "TVR",
+   "city": "Rome",
+   "stadium": "Trastevere Stadium",
+   "home": "#7a1f2b",
+   "change": "#f2c200"
+  },
+  {
+   "code": "PAG",
+   "city": "Pagani",
+   "stadium": "Stadio Marcello Torre",
+   "home": "#1f5fbf",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "GEL",
+   "city": "Vallo della Lucania",
+   "stadium": "Stadio Giovanni Morra",
+   "home": "#c8102e",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "MNT",
+   "city": "Monastir",
+   "stadium": "Campo Comunale",
+   "home": "#1f5fbf",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "MFC",
+   "city": "Martina Franca",
+   "stadium": "Stadio Giuseppe Domenico Tursi",
+   "home": "#1f5fbf",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "GRV",
+   "city": "Gravina in Puglia",
+   "stadium": "Stadio Stefano Vicino",
+   "home": "#f2c200",
+   "change": "#1f5fbf"
+  },
+  {
+   "code": "NAR",
+   "city": "Nardò",
+   "stadium": "Stadio Giovanni Paolo II",
+   "home": "#7a1f2b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "FAN",
+   "city": "Andria",
+   "stadium": "Stadio degli Ulivi",
+   "home": "#1f5fbf",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "NIS",
+   "city": "Caltanissetta",
+   "stadium": "Stadio Marco Tomaselli",
+   "home": "#c8102e",
+   "change": "#f2c200"
+  },
+  {
+   "code": "RGG",
+   "city": "Reggio Calabria",
+   "stadium": "Stadio Oreste Granillo",
+   "home": "#7a1f2b",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "SIR",
+   "city": "Siracusa",
+   "stadium": "Stadio Nicola De Simone",
+   "home": "#1a73c7",
+   "change": "#f6f6f6"
+  },
+  {
+   "code": "TRP",
+   "city": "Erice",
+   "stadium": "Stadio Mokarta",
+   "home": "#7a1f2b",
+   "change": "#f6f6f6"
+  }
+ ]
+}

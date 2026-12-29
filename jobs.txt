@@ -1,0 +1,4 @@
+CUPS=1 HOLD=1 STOPS=420 N=8 sim_core diag_human_employment --ignored --nocapture
+CUPS=1 HOLD=1 STOPS=420 N=8 SABOTAGE=1 sim_core diag_human_employment --ignored --nocapture
+CUPS=1 BOARD=4 HOLD=1 STOPS=420 N=8 sim_core diag_human_employment --ignored --nocapture
+CUPS=1 BOARD=4 HOLD=1 STOPS=420 N=8 SABOTAGE=1 sim_core diag_human_employment --ignored --nocapture
