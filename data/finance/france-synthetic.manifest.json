@@ -1,0 +1,23 @@
+{
+  "pack": "france-synthetic.json",
+  "sha256": "ba382ba17e184eba3ccf49f7dcd10337c9470d7ea950fa0a68c763394f55b3bb",
+  "inputs": [
+    {
+      "path": "data/leagues/ligue-1.json",
+      "sha256": "1f5d33e41379235d1f17c34e102e338607689bf9b9fd83731629d3434cbf34dc"
+    },
+    {
+      "path": "data/leagues/ligue-2.json",
+      "sha256": "9bf66bd7942a5c3f6e0e67a6c2f6d3d31dcc955cbb2805382015c2c2ecbb8979"
+    },
+    {
+      "path": "data/leagues/ligue-3.json",
+      "sha256": "0241e2d752d7ce5fa4e2388e20d5cdcca8e81830d07ea24c0530d99fdb236a41"
+    },
+    {
+      "path": "data/leagues/national-1.json",
+      "sha256": "ed85ceaad29785892b35f969db150ce50021193fbda75e79de2e579adaef77c9"
+    }
+  ],
+  "builder": "data/build_finance_abroad.py"
+}
