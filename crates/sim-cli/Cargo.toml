@@ -1,0 +1,17 @@
+[package]
+name = "sim-cli"
+version.workspace = true
+edition.workspace = true
+
+[features]
+# The machine's own maths, as careers had it before 29 December 2026 (`sim-core`'s fmath).
+system-maths = ["sim-core/system-maths"]
+
+[dependencies]
+clap.workspace = true
+serde_json.workspace = true
+sim-core = { path = "../sim-core" }
+sim-store = { path = "../sim-store" }
+
+[dev-dependencies]
+tempfile.workspace = true

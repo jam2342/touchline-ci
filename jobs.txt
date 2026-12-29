@@ -1,0 +1,9 @@
+PACK=england SEASONS=9 sim_core diag_rich_and_poor --ignored --nocapture
+PACK=england SEASONS=9 SEED=2 sim_core diag_rich_and_poor --ignored --nocapture
+PACK=turkey SEASONS=9 sim_core diag_rich_and_poor --ignored --nocapture
+PACK=germany SEASONS=9 sim_core diag_rich_and_poor --ignored --nocapture
+PACK=spain SEASONS=14 sim_core diag_facilities --ignored --nocapture
+PACK=england SEASONS=14 sim_core diag_facilities --ignored --nocapture
+PACK=france SEASONS=14 sim_core diag_facilities --ignored --nocapture
+PACK=turkey SEASONS=14 sim_core diag_facilities --ignored --nocapture
+sim_core diag_sponsors --ignored --nocapture
