@@ -1,0 +1,6 @@
+PACK=england SEASONS=30 sim_core diag_world_health --ignored --nocapture
+PACK=france SEASONS=30 sim_core diag_world_health --ignored --nocapture
+PACK=germany SEASONS=30 sim_core diag_world_health --ignored --nocapture
+PACK=italy SEASONS=30 sim_core diag_world_health --ignored --nocapture
+PACK=turkey SEASONS=30 sim_core diag_world_health --ignored --nocapture
+PACK=spain SEASONS=30 sim_core diag_world_health --ignored --nocapture

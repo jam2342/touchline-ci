@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "club": "ARS",
+    "events": [
+      {"at": "2027-03-01T09:00:00+00:00", "decision": "upheld"},
+      {"at": "2027-03-08T09:00:00+00:00", "decision": {"deduct": 8}},
+      {"at": "2027-03-15T09:00:00+00:00", "decision": "appeal"},
+      {"at": "2027-03-19T09:00:00+00:00", "decision": "stay"},
+      {"at": "2027-08-20T09:00:00+01:00", "decision": {"vary": 5}}
+    ]
+  },
+  {
+    "id": 2,
+    "club": "CHE",
+    "events": [
+      {"at": "2027-01-11T09:00:00+00:00", "decision": "upheld"},
+      {"at": "2027-01-18T09:00:00+00:00", "decision": {"registration_ban": {"days": 390, "renewals": false}}}
+    ]
+  },
+  {
+    "id": 3,
+    "club": "NOR",
+    "events": [
+      {"at": "2027-04-05T09:00:00+01:00", "decision": "upheld"},
+      {"at": "2027-04-12T09:00:00+01:00", "decision": {"deduct_next": 6}}
+    ]
+  }
+]
