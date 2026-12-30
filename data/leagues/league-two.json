@@ -1,0 +1,31 @@
+{
+  "method": {"carry": {"E2": 0.6457, "E3": 0.5433}, "gapLeagueTwo": [0.436, 0.492, 0.464], "leagueTwoNewcomerMean": 0.0527, "leagueTwoNewcomers": 20, "note": "gap is [from relegated clubs, from promoted clubs, used]; strengths on the Premier League scale (0 = an average Premier League side)"},
+  "history": [{"url": "https://www.football-data.co.uk/mmz4281/1516/E2.csv", "sha256": "dfd3f47b57ef8f4478e3fae64bf1b72a746679ef4d3b9ad292dc6075a628bb77"}, {"url": "https://www.football-data.co.uk/mmz4281/1516/E3.csv", "sha256": "af980da2e102900c283b77c5efc21210adb6a591c78e1f59f04407ed4fa3699e"}, {"url": "https://www.football-data.co.uk/mmz4281/1617/E2.csv", "sha256": "744967588b58dc4540b8d0c774520d9e15a57ecf46f77e0de0987d9ab7970318"}, {"url": "https://www.football-data.co.uk/mmz4281/1617/E3.csv", "sha256": "ab6d33acb8c646f282a643f1fdad055a632f64f974fe4b7946205c3a4cfa57ca"}, {"url": "https://www.football-data.co.uk/mmz4281/1718/E2.csv", "sha256": "a380ad5058b2dfd46bc82e7969ffbe020396a68d1a5f1c613cd7031e0e68dae0"}, {"url": "https://www.football-data.co.uk/mmz4281/1718/E3.csv", "sha256": "a414014fb3939d0175c97df261f29ef185466f9e5548755a5cb5b5f567a2f8f8"}, {"url": "https://www.football-data.co.uk/mmz4281/1819/E2.csv", "sha256": "a60bc928d4aaf8a52fc00fc6f1efecb99e84756c9627b84856db7c7a6b53e64e"}, {"url": "https://www.football-data.co.uk/mmz4281/1819/E3.csv", "sha256": "7494db528e217926bd03d9d469dd52d7043c85b8c9e9fc7f477ea5675383291c"}, {"url": "https://www.football-data.co.uk/mmz4281/1920/E2.csv", "sha256": "9059ede04b5c294511be583b9c85ae2acdf940c3442dd288082a3b0cd7892f94"}, {"url": "https://www.football-data.co.uk/mmz4281/1920/E3.csv", "sha256": "4989515126e1d4cc9ae5276e44e36660fe3632f881a8ae39b4328f66e714bec2"}, {"url": "https://www.football-data.co.uk/mmz4281/2021/E2.csv", "sha256": "b6cd8d6280f54fc86cab646c74b65d40b31a2300f56a00a8df9e9d3549304cec"}, {"url": "https://www.football-data.co.uk/mmz4281/2021/E3.csv", "sha256": "fafff0ee8daf33ca954f94f6856048451ec398688bb6cb357d8aa4d5ded8a3a6"}, {"url": "https://www.football-data.co.uk/mmz4281/2122/E2.csv", "sha256": "bc3cb4de64d290f682be5941e7512f46216b0758e274ad205547a634d9d70270"}, {"url": "https://www.football-data.co.uk/mmz4281/2122/E3.csv", "sha256": "dff7be2d8803eca6f5d0d0f5d3c5e96272c450407388150961920cbd85920bf0"}, {"url": "https://www.football-data.co.uk/mmz4281/2223/E2.csv", "sha256": "c6c1b7366815c4888e62d7f14443f8052291b4ec8702674c1c0caf04ddf9ace5"}, {"url": "https://www.football-data.co.uk/mmz4281/2223/E3.csv", "sha256": "96778f4c63843634b4690e34d740eb58bd474a0f08c6be48c1987ce92093fa5a"}, {"url": "https://www.football-data.co.uk/mmz4281/2324/E2.csv", "sha256": "48e5c8d7f3fbb2a0d3ac956f066b129743789b34fe3db41dbcb31363c22fc303"}, {"url": "https://www.football-data.co.uk/mmz4281/2324/E3.csv", "sha256": "10da9da5badeb696d163154b26fa43875bfc9fd96d2ed81c5e4d5958e7d231ef"}, {"url": "https://www.football-data.co.uk/mmz4281/2425/E2.csv", "sha256": "d4c0ebde3806714fe01a43935409e803ca35118d746d635480eaf9574d561c49"}, {"url": "https://www.football-data.co.uk/mmz4281/2425/E3.csv", "sha256": "fd8e1e2483478b14ce7d0cc0317ab4b8fc0abf6e44e76613d855212f8acd760d"}, {"url": "https://www.football-data.co.uk/mmz4281/2526/E2.csv", "sha256": "4c96eff8a2f20c5e26015af8609c4f90478ff055f58ab6e137cc3445bf4c67ee"}, {"url": "https://www.football-data.co.uk/mmz4281/2526/E3.csv", "sha256": "eff4fa15cb18857091d1f0666d0b8a6c61eda7a8374feef8f2d8a38244e0e45d"}],
+  "strengths": {"ACC": -2.60166, "BTN": -2.27095, "BRR": -2.57804, "CHT": -2.77882, "CHF": -2.29458, "COL": -2.3182, "CRA": -2.7552, "CRE": -2.40087, "EXE": -2.13409, "FLE": -2.48355, "GIL": -2.69614, "GRI": -2.18828, "NPT": -2.81425, "NTH": -2.49907, "OLD": -2.28277, "PVA": -2.35869, "ROC": -2.44309, "ROT": -2.42888, "SAL": -2.35363, "SHR": -2.79063, "SWI": -2.34182, "TRN": -2.76701, "WAL": -2.47174, "YOR": -2.44309},
+  "clubs": [
+    {"id": 901, "name": "Accrington Stanley", "shortName": "Accrington Stanley", "code": "ACC"},
+    {"id": 902, "name": "Barnet", "shortName": "Barnet", "code": "BTN"},
+    {"id": 903, "name": "Bristol Rovers", "shortName": "Bristol Rovers", "code": "BRR"},
+    {"id": 904, "name": "Cheltenham Town", "shortName": "Cheltenham Town", "code": "CHT"},
+    {"id": 905, "name": "Chesterfield", "shortName": "Chesterfield", "code": "CHF"},
+    {"id": 906, "name": "Colchester United", "shortName": "Colchester United", "code": "COL"},
+    {"id": 907, "name": "Crawley Town", "shortName": "Crawley Town", "code": "CRA"},
+    {"id": 908, "name": "Crewe Alexandra", "shortName": "Crewe Alexandra", "code": "CRE"},
+    {"id": 909, "name": "Exeter City", "shortName": "Exeter City", "code": "EXE"},
+    {"id": 910, "name": "Fleetwood Town", "shortName": "Fleetwood Town", "code": "FLE"},
+    {"id": 911, "name": "Gillingham", "shortName": "Gillingham", "code": "GIL"},
+    {"id": 912, "name": "Grimsby Town", "shortName": "Grimsby Town", "code": "GRI"},
+    {"id": 913, "name": "Newport County", "shortName": "Newport County", "code": "NPT"},
+    {"id": 914, "name": "Northampton Town", "shortName": "Northampton Town", "code": "NTH"},
+    {"id": 915, "name": "Oldham Athletic", "shortName": "Oldham Athletic", "code": "OLD"},
+    {"id": 916, "name": "Port Vale", "shortName": "Port Vale", "code": "PVA"},
+    {"id": 917, "name": "Rochdale", "shortName": "Rochdale", "code": "ROC"},
+    {"id": 918, "name": "Rotherham United", "shortName": "Rotherham United", "code": "ROT"},
+    {"id": 919, "name": "Salford City", "shortName": "Salford City", "code": "SAL"},
+    {"id": 920, "name": "Shrewsbury Town", "shortName": "Shrewsbury Town", "code": "SHR"},
+    {"id": 921, "name": "Swindon Town", "shortName": "Swindon Town", "code": "SWI"},
+    {"id": 922, "name": "Tranmere Rovers", "shortName": "Tranmere Rovers", "code": "TRN"},
+    {"id": 923, "name": "Walsall", "shortName": "Walsall", "code": "WAL"},
+    {"id": 924, "name": "York City", "shortName": "York City", "code": "YOR"}
+  ]
+}
