@@ -1,0 +1,23 @@
+{
+  "pack": "spain-synthetic.json",
+  "sha256": "8c2efb27588657d63a118efe9f421896ff6bda884f2ce694f2894ddb2d265377",
+  "inputs": [
+    {
+      "path": "data/leagues/la-liga.json",
+      "sha256": "a75069ade9099c3f43cbc15c48414cfe901540e6bb4bafd56053ed0e8c91dc19"
+    },
+    {
+      "path": "data/leagues/segunda.json",
+      "sha256": "1201ab97fa14b7eb9c055acbcb8b42c07122ed27114197ecd67821944b24c59e"
+    },
+    {
+      "path": "data/leagues/primera-federacion.json",
+      "sha256": "926a67859bb968448481b5ead38ce6cf00b63347b7fc729cfc161854317907da"
+    },
+    {
+      "path": "data/leagues/segunda-federacion.json",
+      "sha256": "075da24befec87886c5a0ddbafaa7024400e85c8bb5a9b35dbe8c7b839556770"
+    }
+  ],
+  "builder": "data/build_finance_abroad.py"
+}
