@@ -1,0 +1,222 @@
+{
+ "about": "Who enters the three UEFA club competitions, and where. The 2026/27 list is the one in force, already rebalanced for the title holders, Russia and Liechtenstein.",
+ "retrieved": "2026-12-25",
+ "marks": {"R": "UEFA's own text", "S": "secondary source", "D": "derived here", "U": "not confirmed"},
+ "sources": [
+  {
+   "mark": "R",
+   "what": "UCL regulations 2026/27, Annex A (list), Art. 3 (vacancies), Art. 15 (transfers between competitions)",
+   "url": "https://rfef.es/sites/default/files/uefa_ucl_2627.pdf"
+  },
+  {"mark": "S", "what": "Default quotas for the 2024-27 cycle", "url": "https://en.wikipedia.org/wiki/UEFA_coefficient"},
+  {"mark": "S", "what": "2027/28 list by rank", "url": "https://en.wikipedia.org/wiki/2027%E2%80%9328_UEFA_Champions_League"}
+ ],
+ "2026/27": {
+  "mark": "R",
+  "association_seasons": "2020/21 to 2024/25",
+  "russia_rank": 26,
+  "liechtenstein_rank": 44,
+  "notation": {
+   "CH": "champions",
+   "N2": "league runners-up, and so on",
+   "CW": "domestic cup winners",
+   "EPS": "European Performance Spot",
+   "ranks": "association rank in the five-year table that sets this list"
+  },
+  "ucl": {
+   "champions_path": {
+    "Q1": [{"ranks": [24, 25, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55], "enter": ["CH"]}],
+    "Q2": [{"ranks": [15, 16, 17, 18, 19, 20, 21, 22, 27, 28], "enter": ["CH"]}, {"teams": 14, "winners_of": "ucl.champions_path.Q1"}],
+    "Q3": [{"teams": 12, "winners_of": "ucl.champions_path.Q2"}],
+    "PO": [{"ranks": [11, 12, 13, 14], "enter": ["CH"]}, {"teams": 6, "winners_of": "ucl.champions_path.Q3"}]
+   },
+   "league_path": {
+    "Q2": [{"ranks": [10, 13, 14, 15], "enter": ["N2"]}],
+    "Q3": [
+     {"ranks": [5], "enter": ["N4"]},
+     {"ranks": [6], "enter": ["N3"]},
+     {"ranks": [8, 9, 11, 12], "enter": ["N2"]},
+     {"teams": 2, "winners_of": "ucl.league_path.Q2"}
+    ],
+    "PO": [{"teams": 4, "winners_of": "ucl.league_path.Q3"}]
+   },
+   "league_phase": [
+    {"ranks": [1, 2, 3, 4], "enter": ["CH", "N2", "N3", "N4"]},
+    {"ranks": [5], "enter": ["CH", "N2", "N3"]},
+    {"ranks": [6, 7], "enter": ["CH", "N2"]},
+    {"ranks": [8, 9, 10, 23], "enter": ["CH"]},
+    {"teams": 2, "special": "EPS"},
+    {"teams": 5, "winners_of": "ucl.champions_path.PO"},
+    {"teams": 2, "winners_of": "ucl.league_path.PO"}
+   ]
+  },
+  "uel": {
+   "champions_path": {"Q3": [{"teams": 12, "losers_of": "ucl.champions_path.Q2"}]},
+   "main_path": {
+    "Q1": [{"ranks": [21, 22, 23, 24, 25, 27, 28, 29, 30, 31, 32, 33], "enter": ["CW"]}],
+    "Q2": [
+     {"ranks": [6], "enter": ["N4"]},
+     {"ranks": [7, 8, 9, 10, 11, 12], "enter": ["N3"]},
+     {"ranks": [16, 17, 18, 19, 20], "enter": ["CW"]},
+     {"teams": 6, "winners_of": "uel.main_path.Q1"}
+    ],
+    "Q3": [{"ranks": [13, 14, 15], "enter": ["CW"]}, {"teams": 2, "losers_of": "ucl.league_path.Q2"}, {"teams": 9, "winners_of": "uel.main_path.Q2"}]
+   },
+   "play_offs": {
+    "PO": [
+     {"ranks": [8, 9, 10, 11, 12], "enter": ["CW"]},
+     {"teams": 6, "losers_of": "ucl.champions_path.Q3"},
+     {"teams": 6, "winners_of": "uel.champions_path.Q3"},
+     {"teams": 7, "winners_of": "uel.main_path.Q3"}
+    ]
+   },
+   "league_phase": [
+    {"ranks": [1, 2, 3, 4, 5], "enter": ["CW", "N5"]},
+    {"ranks": [6, 7], "enter": ["CW"]},
+    {"teams": 1, "special": "UECL holder"},
+    {"teams": 5, "losers_of": "ucl.champions_path.PO"},
+    {"teams": 2, "losers_of": "ucl.league_path.PO"},
+    {"teams": 4, "losers_of": "ucl.league_path.Q3"},
+    {"teams": 12, "winners_of": "uel.play_offs.PO"}
+   ]
+  },
+  "uecl": {
+   "champions_path": {
+    "Q2": [{"teams": 12, "losers_of": "ucl.champions_path.Q1"}],
+    "Q3": [{"teams": 2, "losers_of": "ucl.champions_path.Q1"}, {"teams": 6, "winners_of": "uecl.champions_path.Q2"}],
+    "PO": [{"teams": 6, "losers_of": "uel.champions_path.Q3"}, {"teams": 4, "winners_of": "uecl.champions_path.Q3"}]
+   },
+   "main_path": {
+    "Q1": [
+     {"ranks": [30, 31, 32, 33], "enter": ["N3"]},
+     {"ranks": [34, 35, 36, 37, 38, 39, 40, 41, 42, 43], "enter": ["N2", "N3"]},
+     {"ranks": [45, 46, 47, 48, 49, 50], "enter": ["CW", "N2", "N3"]},
+     {"ranks": [51, 52, 53, 54, 55], "enter": ["CW", "N2"]}
+    ],
+    "Q2": [
+     {"ranks": [6], "enter": ["N5"]},
+     {"ranks": [7, 8, 9, 10, 11, 12, 13, 14, 15], "enter": ["N4"]},
+     {"ranks": [13, 14, 15], "enter": ["N3"]},
+     {"ranks": [16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 27, 28, 29], "enter": ["N2", "N3"]},
+     {"ranks": [30, 31, 32, 33], "enter": ["N2"]},
+     {"ranks": [34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44], "enter": ["CW"]},
+     {"teams": 6, "losers_of": "uel.main_path.Q1"},
+     {"teams": 26, "winners_of": "uecl.main_path.Q1"}
+    ],
+    "Q3": [{"teams": 9, "losers_of": "uel.main_path.Q2"}, {"teams": 43, "winners_of": "uecl.main_path.Q2"}],
+    "PO": [{"ranks": [1, 2, 3, 4, 5], "enter": ["N6"]}, {"teams": 7, "losers_of": "uel.main_path.Q3"}, {"teams": 26, "winners_of": "uecl.main_path.Q3"}]
+   },
+   "league_phase": [
+    {"teams": 12, "losers_of": "uel.play_offs.PO"},
+    {"teams": 5, "winners_of": "uecl.champions_path.PO"},
+    {"teams": 19, "winners_of": "uecl.main_path.PO"}
+   ]
+  },
+  "round_sizes": {
+   "ucl.champions_path.Q1": 28,
+   "ucl.champions_path.Q2": 24,
+   "ucl.champions_path.Q3": 12,
+   "ucl.champions_path.PO": 10,
+   "ucl.league_path.Q2": 4,
+   "ucl.league_path.Q3": 8,
+   "ucl.league_path.PO": 4,
+   "ucl.league_phase": 36,
+   "uel.champions_path.Q3": 12,
+   "uel.main_path.Q1": 12,
+   "uel.main_path.Q2": 18,
+   "uel.main_path.Q3": 14,
+   "uel.play_offs.PO": 24,
+   "uel.league_phase": 36,
+   "uecl.champions_path.Q2": 12,
+   "uecl.champions_path.Q3": 8,
+   "uecl.champions_path.PO": 10,
+   "uecl.main_path.Q1": 52,
+   "uecl.main_path.Q2": 86,
+   "uecl.main_path.Q3": 52,
+   "uecl.main_path.PO": 38,
+   "uecl.league_phase": 36
+  },
+  "moved_up": [
+   {"why": "the UCL holder (Paris) had qualified as a champion", "now": "Ukraine champion to the league phase; champions of ranks 27 and 28 to Q2"},
+   {
+    "why": "the UEL holder (Aston Villa) had qualified by league place",
+    "now": "Portugal's runner-up to the league phase; runners-up of ranks 11 and 12 to league-path Q3"
+   }
+  ],
+  "transfers": {
+   "note": "where the losers of a round go",
+   "mark": "R",
+   "ucl.champions_path": {
+    "Q1": "uecl.champions_path.Q2 (two of the 14 drawn to skip to Q3)",
+    "Q2": "uel.champions_path.Q3",
+    "Q3": "uel.play_offs.PO",
+    "PO": "uel.league_phase"
+   },
+   "ucl.league_path": {"Q2": "uel.main_path.Q3", "Q3": "uel.league_phase", "PO": "uel.league_phase"},
+   "uel": {
+    "main_path.Q1": "uecl.main_path.Q2",
+    "main_path.Q2": "uecl.main_path.Q3",
+    "main_path.Q3": "uecl.main_path.PO",
+    "champions_path.Q3": "uecl.champions_path.PO",
+    "play_offs.PO": "uecl.league_phase"
+   }
+  }
+ },
+ "default": {
+  "mark": "S",
+  "note": "Clubs per association before holders and vacancies are dealt with. Ranks leave Liechtenstein out. LP is the league phase. Spain-style cases, where a cup winner is already in, change who takes a place and never how many there are.",
+  "quotas": [
+   {"ranks": "1-4", "ucl": {"LP": 4}, "uel": {"LP": 2}, "uecl": {"PO": 1}},
+   {"ranks": "5", "ucl": {"LP": 3, "Q3": 1}, "uel": {"LP": 2}, "uecl": {"PO": 1}},
+   {"ranks": "6", "ucl": {"LP": 2, "Q3": 1}, "uel": {"LP": 1, "Q2": 1}, "uecl": {"Q2": 1}},
+   {"ranks": "7", "ucl": {"LP": 1, "Q3": 1}, "uel": {"LP": 1, "Q2": 1}, "uecl": {"Q2": 1}},
+   {"ranks": "8-9", "ucl": {"LP": 1, "Q3": 1}, "uel": {"PO": 1, "Q2": 1}, "uecl": {"Q2": 1}},
+   {"ranks": "10", "ucl": {"LP": 1, "Q2": 1}, "uel": {"PO": 1, "Q2": 1}, "uecl": {"Q2": 1}},
+   {"ranks": "11-12", "ucl": {"PO": 1, "Q2": 1}, "uel": {"PO": 1, "Q2": 1}, "uecl": {"Q2": 1}},
+   {"ranks": "13-14", "ucl": {"PO": 1, "Q2": 1}, "uel": {"Q3": 1}, "uecl": {"Q2": 2}},
+   {"ranks": "15", "ucl": {"Q2": 2}, "uel": {"Q3": 1}, "uecl": {"Q2": 2}},
+   {"ranks": "16-22", "ucl": {"Q2": 1}, "uel": {"Q1": 1}, "uecl": {"Q2": 2}},
+   {"ranks": "23-29", "ucl": {"Q1": 1}, "uel": {"Q1": 1}, "uecl": {"Q2": 2}},
+   {"ranks": "30-33", "ucl": {"Q1": 1}, "uel": {"Q1": 1}, "uecl": {"Q2": 1, "Q1": 1}},
+   {"ranks": "34-37", "ucl": {"Q1": 1}, "uel": {}, "uecl": {"Q2": 1, "Q1": 2}},
+   {"ranks": "38-49", "ucl": {"Q1": 1}, "uel": {}, "uecl": {"Q1": 3}},
+   {"ranks": "50-54", "ucl": {"Q1": 1}, "uel": {}, "uecl": {"Q1": 2}},
+   {"ranks": "Liechtenstein", "ucl": {}, "uel": {}, "uecl": {"by its rank": 1}}
+  ]
+ },
+ "2027/28": {
+  "mark": "S",
+  "association_seasons": "2021/22 to 2025/26",
+  "note": "The default list by the new ranks; the holders are not known yet. Portugal is 6th, the Netherlands 7th, Turkey 9th."
+ },
+ "six_countries": {
+  "mark": "D",
+  "note": "Places by league position as if the cup winner had not already qualified. If it has, its place goes to the best-placed league club without one and the rest move up. EPS adds a UCL league-phase place to the best domestic finisher outside it. 2026/27 as in Annex A; 2027/28 from the default list.",
+  "places": {
+   "England": {
+    "2026/27": {"rank": 1, "ucl": {"league_phase": ["CH", "N2", "N3", "N4"]}, "uel": {"league_phase": ["CW", "N5"]}, "uecl": {"PO": ["N6"]}},
+    "2027/28": {"rank": 1, "ucl": {"league_phase": ["CH", "N2", "N3", "N4"]}, "uel": {"league_phase": ["CW", "N5"]}, "uecl": {"PO": ["N6"]}}
+   },
+   "Italy": {
+    "2026/27": {"rank": 2, "ucl": {"league_phase": ["CH", "N2", "N3", "N4"]}, "uel": {"league_phase": ["CW", "N5"]}, "uecl": {"PO": ["N6"]}},
+    "2027/28": {"rank": 2, "ucl": {"league_phase": ["CH", "N2", "N3", "N4"]}, "uel": {"league_phase": ["CW", "N5"]}, "uecl": {"PO": ["N6"]}}
+   },
+   "Spain": {
+    "2026/27": {"rank": 3, "ucl": {"league_phase": ["CH", "N2", "N3", "N4"]}, "uel": {"league_phase": ["CW", "N5"]}, "uecl": {"PO": ["N6"]}},
+    "2027/28": {"rank": 3, "ucl": {"league_phase": ["CH", "N2", "N3", "N4"]}, "uel": {"league_phase": ["CW", "N5"]}, "uecl": {"PO": ["N6"]}}
+   },
+   "Germany": {
+    "2026/27": {"rank": 4, "ucl": {"league_phase": ["CH", "N2", "N3", "N4"]}, "uel": {"league_phase": ["CW", "N5"]}, "uecl": {"PO": ["N6"]}},
+    "2027/28": {"rank": 4, "ucl": {"league_phase": ["CH", "N2", "N3", "N4"]}, "uel": {"league_phase": ["CW", "N5"]}, "uecl": {"PO": ["N6"]}}
+   },
+   "France": {
+    "2026/27": {"rank": 5, "ucl": {"league_phase": ["CH", "N2", "N3"], "league_path.Q3": ["N4"]}, "uel": {"league_phase": ["CW", "N5"]}, "uecl": {"PO": ["N6"]}},
+    "2027/28": {"rank": 5, "ucl": {"league_phase": ["CH", "N2", "N3"], "league_path.Q3": ["N4"]}, "uel": {"league_phase": ["CW", "N5"]}, "uecl": {"PO": ["N6"]}}
+   },
+   "Turkey": {
+    "2026/27": {"rank": 10, "ucl": {"league_phase": ["CH"], "league_path.Q2": ["N2"]}, "uel": {"PO": ["CW"], "Q2": ["N3"]}, "uecl": {"Q2": ["N4"]}},
+    "2027/28": {"rank": 9, "ucl": {"league_phase": ["CH"], "league_path.Q3": ["N2"]}, "uel": {"PO": ["CW"], "Q2": ["N3"]}, "uecl": {"Q2": ["N4"]}}
+   }
+  }
+ }
+}

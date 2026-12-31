@@ -1,0 +1,9 @@
+sim_core men_abroad --nocapture
+FLOWS=1 PACK=england SEASONS=30 sim_core diag_world_health --ignored --nocapture
+FLOWS=1 PACK=germany SEASONS=30 sim_core diag_world_health --ignored --nocapture
+FLOWS=1 PACK=france SEASONS=30 sim_core diag_world_health --ignored --nocapture
+FLOWS=1 PACK=spain SEASONS=30 sim_core diag_world_health --ignored --nocapture
+FLOWS=1 PACK=italy SEASONS=30 sim_core diag_world_health --ignored --nocapture
+FLOWS=1 PACK=turkey SEASONS=30 sim_core diag_world_health --ignored --nocapture
+FLOWS=1 PACK=england SEASONS=30 SEED=2 sim_core diag_world_health --ignored --nocapture
+FLOWS=1 PACK=germany SEASONS=30 SEED=2 sim_core diag_world_health --ignored --nocapture
