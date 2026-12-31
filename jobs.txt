@@ -1,0 +1,7 @@
+PACK=england SEASONS=6 sim_core diag_fans --ignored --nocapture
+PACK=germany SEASONS=6 sim_core diag_fans --ignored --nocapture
+PACK=france SEASONS=6 sim_core diag_fans --ignored --nocapture
+PACK=spain SEASONS=6 sim_core diag_fans --ignored --nocapture
+PACK=italy SEASONS=6 sim_core diag_fans --ignored --nocapture
+PACK=turkey SEASONS=6 sim_core diag_fans --ignored --nocapture
+PACK=england SEED=2 SEASONS=6 sim_core diag_fans --ignored --nocapture
