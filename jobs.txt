@@ -1,0 +1,2 @@
+PACK=england sim_core diag_where_the_best_play --ignored --nocapture
+PACK=germany sim_core diag_where_the_best_play --ignored --nocapture
