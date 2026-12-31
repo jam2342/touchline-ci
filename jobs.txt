@@ -1,0 +1,6 @@
+PACK=england SEASONS=2 sim_core diag_news --ignored --nocapture
+PACK=germany SEASONS=2 sim_core diag_news --ignored --nocapture
+PACK=france SEASONS=2 sim_core diag_news --ignored --nocapture
+PACK=spain SEASONS=2 sim_core diag_news --ignored --nocapture
+PACK=italy SEASONS=2 sim_core diag_news --ignored --nocapture
+PACK=turkey SEASONS=2 sim_core diag_news --ignored --nocapture
