@@ -1,0 +1,16 @@
+WORKS=2 PACK=england SEASONS=14 sim_core diag_facilities --ignored --nocapture
+COMMON=0.5 PACK=england SEASONS=14 sim_core diag_facilities --ignored --nocapture
+COMMON=1.5 PACK=england SEASONS=14 sim_core diag_facilities --ignored --nocapture
+COMMON=4 PACK=england SEASONS=14 sim_core diag_facilities --ignored --nocapture
+WORKS=2 PACK=france SEASONS=14 sim_core diag_facilities --ignored --nocapture
+COMMON=0.5 PACK=france SEASONS=14 sim_core diag_facilities --ignored --nocapture
+COMMON=1.5 PACK=france SEASONS=14 sim_core diag_facilities --ignored --nocapture
+COMMON=4 PACK=france SEASONS=14 sim_core diag_facilities --ignored --nocapture
+WORKS=2 PACK=spain SEASONS=14 sim_core diag_facilities --ignored --nocapture
+COMMON=0.5 PACK=spain SEASONS=14 sim_core diag_facilities --ignored --nocapture
+COMMON=1.5 PACK=spain SEASONS=14 sim_core diag_facilities --ignored --nocapture
+COMMON=4 PACK=spain SEASONS=14 sim_core diag_facilities --ignored --nocapture
+WORKS=2 PACK=turkey SEASONS=14 sim_core diag_facilities --ignored --nocapture
+COMMON=0.5 PACK=turkey SEASONS=14 sim_core diag_facilities --ignored --nocapture
+COMMON=1.5 PACK=turkey SEASONS=14 sim_core diag_facilities --ignored --nocapture
+COMMON=4 PACK=turkey SEASONS=14 sim_core diag_facilities --ignored --nocapture
