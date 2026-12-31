@@ -1,0 +1,114 @@
+{
+ "about": "What UEFA pays in 2026/27, in euros. UEFA calls the figures provisional.",
+ "retrieved": "2026-12-25",
+ "marks": {"R": "UEFA's own text", "S": "secondary source", "D": "derived here", "U": "not confirmed"},
+ "mark": "R",
+ "sources": [
+  {
+   "mark": "R",
+   "what": "UEFA Circular Letter 48/2026, 13 July 2026, sections 1 to 3 and the three payment schedules",
+   "url": "https://www.ksi.is/api/download/media/e1wixrnh/20260713_circular_2026_48_en-1.pdf"
+  }
+ ],
+ "gross": 4400000000,
+ "costs": 387000000,
+ "qualifying_pot": 132000000,
+ "solidarity_pot": 308000000,
+ "womens_football": 22000000,
+ "youth_league": 3000000,
+ "to_clubs_share_of_net": 0.935,
+ "super_cup": {"each": 4000000, "winner_extra": 1000000},
+ "competitions": {
+  "ucl": {
+   "total": 2467000000,
+   "league_play_off_losers": 4290000,
+   "start": {"down": 17870000, "balance": 750000},
+   "win": 2100000,
+   "draw": 700000,
+   "ranking_share": 275000,
+   "top8": 2000000,
+   "ninth_to_16th": 1000000,
+   "KPO": 1000000,
+   "R16": 11000000,
+   "QF": 12500000,
+   "SF": 15000000,
+   "final": 18500000,
+   "winner": 6500000,
+   "value": {"total": 853000000, "european_part": 0.73, "share_european": 935000, "share_other": 346000}
+  },
+  "uel": {
+   "total": 565000000,
+   "start": {"down": 4140000, "balance": 170000},
+   "win": 450000,
+   "draw": 150000,
+   "ranking_share": 75000,
+   "top8": 600000,
+   "ninth_to_16th": 300000,
+   "KPO": 300000,
+   "R16": 1750000,
+   "QF": 2500000,
+   "SF": 4200000,
+   "final": 7000000,
+   "winner": 6000000,
+   "value": {"share_european": 217000, "share_other": 80000}
+  },
+  "uecl": {
+   "total": 285000000,
+   "start": {"down": 3050000, "balance": 120000},
+   "win": 400000,
+   "draw": 133000,
+   "ranking_share": 28000,
+   "top8": 400000,
+   "ninth_to_16th": 200000,
+   "KPO": 200000,
+   "R16": 800000,
+   "QF": 1300000,
+   "SF": 2500000,
+   "final": 4000000,
+   "winner": 3000000,
+   "value": {"share_european": 63000, "share_other": 23000}
+  }
+ },
+ "notes": {
+  "draw": "The third of a win left over from each draw goes into the ranking shares, so one share is worth a little more than stated.",
+  "ranking_share": "36 shares for 1st down to 1 for 36th: 666 in all.",
+  "value": "Two lists of the 36 clubs, each 36 shares down to 1. The European list averages the rank of the club's market and its five-year coefficient rank; the other is the ten-year coefficient rank.",
+  "stages": "Each knockout amount is for reaching that stage, and they add up."
+ },
+ "qualifying": {
+  "per_round_played": 175000,
+  "out_of_uecl": {"Q1": 150000, "Q2": 350000, "Q3": 550000, "PO": 750000},
+  "champion_in_no_league_phase": 260000,
+  "no_round_fee_for": ["UCL play-offs and every round of a club that reached them", "the UCL league-path Q3 a club lost", "the UEL play-offs a club won"]
+ },
+ "paid_on": {
+  "ucl": {
+   "2026-08-21": ["Super Cup"],
+   "2026-09-18": ["play-off losers", "start.down", "value 75%"],
+   "2026-11-20": ["results, matchdays 1 to 4"],
+   "2027-02-19": ["results, matchdays 5 to 8", "ranking shares", "top8 and ninth_to_16th"],
+   "2027-03-26": ["KPO", "R16"],
+   "2027-05-14": ["QF", "SF"],
+   "2027-06-11": ["final", "winner", "value 25%"],
+   "2027-10": ["start.balance", "any surplus"]
+  },
+  "uel": {
+   "2026-09-25": ["start.down", "value 75%"],
+   "2026-11-20": ["results, matchdays 1 to 4"],
+   "2027-02-19": ["results, matchdays 5 to 8", "ranking shares", "top8 and ninth_to_16th"],
+   "2027-03-26": ["KPO", "R16"],
+   "2027-05-14": ["QF", "SF"],
+   "2027-06-11": ["final", "winner", "value 25%"],
+   "2027-10": ["start.balance", "any surplus"]
+  },
+  "uecl": {
+   "2026-09-25": ["start.down", "value 75%"],
+   "2026-11-20": ["results, matchdays 1 to 3"],
+   "2027-01-15": ["results, matchdays 4 to 6", "ranking shares", "top8 and ninth_to_16th"],
+   "2027-03-26": ["KPO", "R16"],
+   "2027-05-14": ["QF", "SF"],
+   "2027-06-11": ["final", "winner", "value 25%"],
+   "2027-10": ["start.balance", "any surplus"]
+  }
+ }
+}

@@ -1,0 +1,3 @@
+PACK=england SEED=3 MODEL=14 SEASONS=20 sim_core diag_rich_and_poor --ignored --nocapture
+sim_core nowhere_else_to_go
+sim_core no_free_date
