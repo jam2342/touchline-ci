@@ -1,0 +1,32 @@
+{
+  "method": {"carrySlope": 0.8001, "carryClubs": 17, "promotedMean": -0.8904, "promotedChampionshipMean": 0.8659, "promotedSlope": 0.1869, "promotedClubs": 6, "centredBy": -0.0376},
+  "sources": [
+    {"url": "https://raw.githubusercontent.com/openfootball/football.json/e0819dc1af0f2e38c95e7c402529725d16316b71/2023-24/en.2.json", "sha256": "630878e082701dc51e36dc48dfe07250c09bdd0a319bef299a278e9d651c55f6"},
+    {"url": "https://raw.githubusercontent.com/openfootball/football.json/e0819dc1af0f2e38c95e7c402529725d16316b71/2024-25/en.1.json", "sha256": "c3d18f552d83382cd4b6b21127adbbfe38e7f8618ddc979fb5404f2df07d0a75"},
+    {"url": "https://raw.githubusercontent.com/openfootball/football.json/e0819dc1af0f2e38c95e7c402529725d16316b71/2024-25/en.2.json", "sha256": "65b13a9e769ac2ed78a3c3f628cb5d76e196d514d4eeb7e0f743a8dd332d8e4f"},
+    {"url": "https://raw.githubusercontent.com/openfootball/football.json/e0819dc1af0f2e38c95e7c402529725d16316b71/2025-26/en.1.json", "sha256": "d6070bdf731546ccf97767f062e8af4bd26dd309dee69f6092025bf9c78f43c1"},
+    {"url": "https://raw.githubusercontent.com/openfootball/football.json/e0819dc1af0f2e38c95e7c402529725d16316b71/2025-26/en.2.json", "sha256": "492a2fad47b787d694a33f06c6a9828fcb91f6351e2466385550c9a2d98a44ae"}
+  ],
+  "clubs": [
+    {"code": "BOU", "basis": "premier-league", "lastSeasonGoalDifferencePerGame": 0.1053, "expectedGoalDifferencePerGame": 0.1219},
+    {"code": "ARS", "basis": "premier-league", "lastSeasonGoalDifferencePerGame": 1.1579, "expectedGoalDifferencePerGame": 0.964},
+    {"code": "AVL", "basis": "premier-league", "lastSeasonGoalDifferencePerGame": 0.1842, "expectedGoalDifferencePerGame": 0.185},
+    {"code": "BRE", "basis": "premier-league", "lastSeasonGoalDifferencePerGame": 0.0789, "expectedGoalDifferencePerGame": 0.1008},
+    {"code": "BHA", "basis": "premier-league", "lastSeasonGoalDifferencePerGame": 0.1579, "expectedGoalDifferencePerGame": 0.164},
+    {"code": "CHE", "basis": "premier-league", "lastSeasonGoalDifferencePerGame": 0.1579, "expectedGoalDifferencePerGame": 0.164},
+    {"code": "COV", "basis": "promoted", "lastSeasonGoalDifferencePerGame": 1.1304, "expectedGoalDifferencePerGame": -0.8033},
+    {"code": "CRY", "basis": "premier-league", "lastSeasonGoalDifferencePerGame": -0.2632, "expectedGoalDifferencePerGame": -0.1729},
+    {"code": "EVE", "basis": "premier-league", "lastSeasonGoalDifferencePerGame": -0.0789, "expectedGoalDifferencePerGame": -0.0255},
+    {"code": "FUL", "basis": "premier-league", "lastSeasonGoalDifferencePerGame": -0.1053, "expectedGoalDifferencePerGame": -0.0466},
+    {"code": "HUL", "basis": "promoted", "lastSeasonGoalDifferencePerGame": 0.087, "expectedGoalDifferencePerGame": -0.9983},
+    {"code": "IPS", "basis": "promoted", "lastSeasonGoalDifferencePerGame": 0.7174, "expectedGoalDifferencePerGame": -0.8805},
+    {"code": "LEE", "basis": "premier-league", "lastSeasonGoalDifferencePerGame": -0.1842, "expectedGoalDifferencePerGame": -0.1098},
+    {"code": "LIV", "basis": "premier-league", "lastSeasonGoalDifferencePerGame": 0.2632, "expectedGoalDifferencePerGame": 0.2482},
+    {"code": "MCI", "basis": "premier-league", "lastSeasonGoalDifferencePerGame": 1.1053, "expectedGoalDifferencePerGame": 0.9219},
+    {"code": "MUN", "basis": "premier-league", "lastSeasonGoalDifferencePerGame": 0.5, "expectedGoalDifferencePerGame": 0.4377},
+    {"code": "NEW", "basis": "premier-league", "lastSeasonGoalDifferencePerGame": -0.0526, "expectedGoalDifferencePerGame": -0.0045},
+    {"code": "NFO", "basis": "premier-league", "lastSeasonGoalDifferencePerGame": -0.0789, "expectedGoalDifferencePerGame": -0.0255},
+    {"code": "SUN", "basis": "premier-league", "lastSeasonGoalDifferencePerGame": -0.1579, "expectedGoalDifferencePerGame": -0.0887},
+    {"code": "TOT", "basis": "premier-league", "lastSeasonGoalDifferencePerGame": -0.2368, "expectedGoalDifferencePerGame": -0.1519}
+  ]
+}

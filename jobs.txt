@@ -1,0 +1,10 @@
+EAGER_K=0 EAGER_J=0 PACK=england SEASONS=10 SEED=1 sim_core diag_rich_and_poor --ignored --nocapture
+EAGER_K=0 EAGER_J=0 PACK=england SEASONS=10 SEED=2 sim_core diag_rich_and_poor --ignored --nocapture
+EAGER_K=3 EAGER_J=0 PACK=england SEASONS=10 SEED=1 sim_core diag_rich_and_poor --ignored --nocapture
+EAGER_K=3 EAGER_J=0 PACK=england SEASONS=10 SEED=2 sim_core diag_rich_and_poor --ignored --nocapture
+EAGER_K=0 EAGER_J=1 PACK=england SEASONS=10 SEED=1 sim_core diag_rich_and_poor --ignored --nocapture
+EAGER_K=0 EAGER_J=1 PACK=england SEASONS=10 SEED=2 sim_core diag_rich_and_poor --ignored --nocapture
+EAGER_K=3 EAGER_J=1 PACK=england SEASONS=10 SEED=1 sim_core diag_rich_and_poor --ignored --nocapture
+EAGER_K=3 EAGER_J=1 PACK=england SEASONS=10 SEED=2 sim_core diag_rich_and_poor --ignored --nocapture
+EAGER_K=8 EAGER_J=2 PACK=england SEASONS=10 SEED=1 sim_core diag_rich_and_poor --ignored --nocapture
+EAGER_K=8 EAGER_J=2 PACK=england SEASONS=10 SEED=2 sim_core diag_rich_and_poor --ignored --nocapture
