@@ -1,0 +1,13 @@
+PACK=england-3 KIND=jobless SEED=1 sim_core diag_challenges --ignored --nocapture
+PACK=england-3 KIND=jobless SEED=2 sim_core diag_challenges --ignored --nocapture
+PACK=england-3 KIND=jobless SEED=3 sim_core diag_challenges --ignored --nocapture
+PACK=germany KIND=jobless SEED=1 sim_core diag_challenges --ignored --nocapture
+PACK=germany KIND=jobless SEED=2 sim_core diag_challenges --ignored --nocapture
+PACK=spain KIND=jobless SEED=1 sim_core diag_challenges --ignored --nocapture
+PACK=spain KIND=jobless SEED=2 sim_core diag_challenges --ignored --nocapture
+PACK=italy KIND=jobless SEED=1 sim_core diag_challenges --ignored --nocapture
+PACK=italy KIND=jobless SEED=2 sim_core diag_challenges --ignored --nocapture
+PACK=france KIND=jobless SEED=1 sim_core diag_challenges --ignored --nocapture
+PACK=france KIND=jobless SEED=2 sim_core diag_challenges --ignored --nocapture
+PACK=turkey KIND=jobless SEED=1 sim_core diag_challenges --ignored --nocapture
+PACK=turkey KIND=jobless SEED=2 sim_core diag_challenges --ignored --nocapture
