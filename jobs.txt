@@ -1,0 +1,14 @@
+PACK=england SEASONS=30 SEED=1 sim_core diag_world_health --ignored --nocapture
+PACK=germany SEASONS=30 SEED=1 sim_core diag_world_health --ignored --nocapture
+PACK=france SEASONS=30 SEED=1 sim_core diag_world_health --ignored --nocapture
+PACK=spain SEASONS=30 SEED=1 sim_core diag_world_health --ignored --nocapture
+PACK=italy SEASONS=30 SEED=1 sim_core diag_world_health --ignored --nocapture
+PACK=turkey SEASONS=30 SEED=1 sim_core diag_world_health --ignored --nocapture
+PACK=england SEASONS=14 SEED=1 sim_core diag_rich_and_poor --ignored --nocapture
+PACK=england SEASONS=14 SEED=2 sim_core diag_rich_and_poor --ignored --nocapture
+PACK=england SEASONS=8 sim_core diag_facilities --ignored --nocapture
+PACK=germany SEASONS=8 sim_core diag_facilities --ignored --nocapture
+PACK=france SEASONS=8 sim_core diag_facilities --ignored --nocapture
+PACK=spain SEASONS=8 sim_core diag_facilities --ignored --nocapture
+PACK=italy SEASONS=8 sim_core diag_facilities --ignored --nocapture
+PACK=turkey SEASONS=8 sim_core diag_facilities --ignored --nocapture
