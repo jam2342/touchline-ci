@@ -1,0 +1,8 @@
+PACK=england SEED=2 MODEL=14 SEASONS=30 sim_core diag_rich_and_poor --ignored --nocapture
+PACK=england SEED=2 MODEL=15 SEASONS=30 sim_core diag_rich_and_poor --ignored --nocapture
+PACK=england SEED=3 MODEL=14 SEASONS=30 sim_core diag_rich_and_poor --ignored --nocapture
+PACK=england SEED=3 MODEL=15 SEASONS=30 sim_core diag_rich_and_poor --ignored --nocapture
+PACK=turkey SEED=2 MODEL=14 SEASONS=30 sim_core diag_rich_and_poor --ignored --nocapture
+PACK=turkey SEED=2 MODEL=15 SEASONS=30 sim_core diag_rich_and_poor --ignored --nocapture
+PACK=turkey SEED=3 MODEL=14 SEASONS=30 sim_core diag_rich_and_poor --ignored --nocapture
+PACK=turkey SEED=3 MODEL=15 SEASONS=30 sim_core diag_rich_and_poor --ignored --nocapture
